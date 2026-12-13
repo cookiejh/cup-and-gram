@@ -7,7 +7,7 @@ import json, html, os, shutil
 from datetime import date
 
 SITE_NAME = "Cup & Gram"
-SITE_URL = os.environ.get("SITE_URL", "https://example.com")  # set real domain later
+SITE_URL = os.environ.get("SITE_URL", "https://cup-and-gram.pages.dev")  # change when a custom domain is added
 ADSENSE_CLIENT = os.environ.get("ADSENSE_CLIENT", "")  # e.g. ca-pub-xxxxxxxx, empty = no ads
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
