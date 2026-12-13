@@ -1,0 +1,22 @@
+[
+ {"slug":"labrador-retriever","name":"Labrador Retriever","size":"large","weight":"55–80 lb","life":"11–14 years"},
+ {"slug":"golden-retriever","name":"Golden Retriever","size":"large","weight":"55–75 lb","life":"10–12 years"},
+ {"slug":"german-shepherd","name":"German Shepherd","size":"large","weight":"50–90 lb","life":"7–10 years"},
+ {"slug":"french-bulldog","name":"French Bulldog","size":"small","weight":"under 28 lb","life":"10–12 years"},
+ {"slug":"bulldog","name":"Bulldog","size":"medium","weight":"40–50 lb","life":"8–10 years"},
+ {"slug":"standard-poodle","name":"Standard Poodle","size":"medium","weight":"40–70 lb","life":"10–18 years"},
+ {"slug":"beagle","name":"Beagle","size":"medium","weight":"20–30 lb","life":"10–15 years"},
+ {"slug":"rottweiler","name":"Rottweiler","size":"large","weight":"80–135 lb","life":"9–10 years"},
+ {"slug":"dachshund","name":"Dachshund","size":"small","weight":"16–32 lb (standard)","life":"12–16 years"},
+ {"slug":"german-shorthaired-pointer","name":"German Shorthaired Pointer","size":"large","weight":"45–70 lb","life":"10–12 years"},
+ {"slug":"pembroke-welsh-corgi","name":"Pembroke Welsh Corgi","size":"medium","weight":"up to 30 lb","life":"12–13 years"},
+ {"slug":"australian-shepherd","name":"Australian Shepherd","size":"medium","weight":"40–65 lb","life":"12–15 years"},
+ {"slug":"yorkshire-terrier","name":"Yorkshire Terrier","size":"small","weight":"about 7 lb","life":"11–15 years"},
+ {"slug":"boxer","name":"Boxer","size":"large","weight":"50–80 lb","life":"10–12 years"},
+ {"slug":"cavalier-king-charles-spaniel","name":"Cavalier King Charles Spaniel","size":"small","weight":"13–18 lb","life":"12–15 years"},
+ {"slug":"siberian-husky","name":"Siberian Husky","size":"medium","weight":"35–60 lb","life":"12–14 years"},
+ {"slug":"great-dane","name":"Great Dane","size":"giant","weight":"110–175 lb","life":"7–10 years"},
+ {"slug":"shih-tzu","name":"Shih Tzu","size":"small","weight":"9–16 lb","life":"10–18 years"},
+ {"slug":"doberman-pinscher","name":"Doberman Pinscher","size":"large","weight":"60–100 lb","life":"10–12 years"},
+ {"slug":"chihuahua","name":"Chihuahua","size":"small","weight":"up to 6 lb","life":"14–16 years"}
+]

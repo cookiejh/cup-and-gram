@@ -1,0 +1,10 @@
+[
+ {"slug":"beanie","name":"Adult Beanie","size":"adult medium","yards":{"fingering":[350,450],"dk":[250,350],"worsted":[200,250],"bulky":[125,175]}},
+ {"slug":"scarf","name":"Scarf","size":"about 6 × 60 in","yards":{"fingering":[550,700],"dk":[450,550],"worsted":[300,450],"bulky":[200,300]}},
+ {"slug":"cowl","name":"Cowl","size":"adult, single loop","yards":{"fingering":[300,400],"dk":[250,350],"worsted":[180,250],"bulky":[120,180]}},
+ {"slug":"mittens","name":"Mittens","size":"adult pair","yards":{"fingering":[250,350],"dk":[200,275],"worsted":[150,200],"bulky":[100,150]}},
+ {"slug":"socks","name":"Socks","size":"adult pair","yards":{"fingering":[350,450],"dk":[300,400]}},
+ {"slug":"baby-blanket","name":"Baby Blanket","size":"about 30 × 36 in","yards":{"fingering":[1000,1400],"dk":[900,1200],"worsted":[700,1000],"bulky":[500,700]}},
+ {"slug":"throw-blanket","name":"Throw Blanket","size":"about 50 × 60 in","yards":{"fingering":[2500,3200],"dk":[2000,2700],"worsted":[1500,2200],"bulky":[1000,1500]}},
+ {"slug":"sweater","name":"Adult Sweater","size":"adult medium, long sleeves","yards":{"fingering":[1800,2200],"dk":[1400,1800],"worsted":[1100,1500],"bulky":[800,1100]}}
+]
