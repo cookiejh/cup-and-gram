@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LOGO = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">'
         '<ellipse cx="12" cy="15.5" rx="4.2" ry="3.6" stroke="#4F7A52"/><circle cx="6.5" cy="10" r="1.7"/><circle cx="17.5" cy="10" r="1.7"/>'
         '<circle cx="9.5" cy="6.5" r="1.7"/><circle cx="14.5" cy="6.5" r="1.7"/></svg>')
-S = Site("pawmath", "Paw Math", "https://pawmath.pages.dev", "#4F7A52", "#E4EEE2", LOGO,
+S = Site("pawmath", "Paw Math", "https://pawmath-clg.pages.dev", "#4F7A52", "#E4EEE2", LOGO,
          [("Dog age", "/dog-age-calculator/"), ("Cat age", "/cat-age-calculator/"), ("Food", "/dog-food-calculator/")],
          "Free pet calculators.")
 
