@@ -3,7 +3,7 @@
 Run: python3 build.py  -> writes the site into ./public
 Add an ingredient to data/ingredients.json and rebuild to get new pages.
 """
-import json, html, os, shutil
+import json, html, os, shutil, sys
 from datetime import date
 
 SITE_NAME = "Cup & Gram"
@@ -15,8 +15,7 @@ OUT = os.path.join(ROOT, "public")
 FRACTIONS = [("1/8", 0.125), ("1/4", 0.25), ("1/3", 1/3), ("1/2", 0.5), ("2/3", 2/3), ("3/4", 0.75), ("1", 1), ("1 1/2", 1.5), ("2", 2), ("3", 3)]
 
 CSS = """
-:root{--paper:#FBF7F0;--card:#FFFDF9;--ink:#211C17;--soft:#6E655B;--line:#E9E0D3;--accent:#B9502F;--accent-bg:#F6E7DF;--sage:#7C8C70;
---serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+__ROOT__
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;font:400 17px/1.65 var(--sans);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
 .w{max-width:720px;margin:0 auto;padding:0 22px}
@@ -68,9 +67,15 @@ footer a{color:var(--soft)}
 @media (max-width:520px){nav{gap:14px}nav a{font-size:.82rem}.card{padding:20px;border-radius:16px}.row{gap:10px}}
 """
 
+# the dealt look of the redesign (sites/deals/cupandgram.html), shared with the home page
+sys.path.insert(0, os.path.join(ROOT, "sites"))
+from theme import theme  # noqa: E402
+THEME_FONTS, THEME_ROOT, THEME_HEAD = theme("cupandgram")
+CSS = CSS.replace("__ROOT__", THEME_ROOT)
+
 LOGO = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">'
         '<path d="M4 6h13l-1.2 13.2a1 1 0 0 1-1 .8H6.2a1 1 0 0 1-1-.8z"/><path d="M17 8h1.5a2 2 0 0 1 0 4H16.6"/>'
-        '<path d="M8 10h3M8 13h2M8 16h3" stroke="#B9502F"/></svg>')
+        '<path d="M8 10h3M8 13h2M8 16h3" style="stroke:var(--accent)"/></svg>')
 
 def page(title, desc, body, path, extra_head=""):
     ads = f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>' if ADSENSE_CLIENT else ""
@@ -78,8 +83,7 @@ def page(title, desc, body, path, extra_head=""):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{SITE_URL}{path}">{ads}{extra_head}
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+{THEME_HEAD}{THEME_FONTS}
 <style>{CSS}</style></head><body>
 <header><div class="w"><a class="logo" href="/">{LOGO}{SITE_NAME}</a><nav><a href="/">Converter</a><a href="/recipe-scaler/">Scaler</a><a href="/oven-temperature/">Oven</a></nav></div></header>
 <main class="w">{body}</main>
@@ -119,11 +123,10 @@ def build():
     os.makedirs(OUT)
     urls = ["/", "/recipe-scaler/", "/oven-temperature/", "/about/", "/privacy/"]
 
-    links = "".join(f'<a href="/{i["slug"]}-cups-to-grams/">{html.escape(i["name"])}</a>' for i in ings)
-    write("/", page(f"{SITE_NAME} – Cups to Grams Converter for Baking",
-        "Convert cups, tablespoons and teaspoons to grams for flour, sugar, butter and more. Free baking conversion calculator.",
-        f"<p class='eyebrow'>Baking conversions</p><h1>Cups to grams,<br>measured right.</h1><div class='ticks'></div><p class='lede'>Baking by weight is more accurate than by volume. Pick an ingredient and amount to get grams and ounces instantly.</p>"
-        f"{converter_form(ings, 'all-purpose-flour')}<h2>Conversion charts by ingredient</h2><div class='grid'>{links}</div>", "/"))
+    # The home page is its own design (home_cupandgram.py); the tool pages below keep the document layout.
+    from home_cupandgram import build_home
+    ads = f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>' if ADSENSE_CLIENT else ""
+    build_home(OUT, ings, SITE_URL, ads)
 
     for i in ings:
         p = f"/{i['slug']}-cups-to-grams/"

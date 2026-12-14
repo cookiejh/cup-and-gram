@@ -1,0 +1,50 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f96451332.jpg",
+   "files": [
+    "photo-f96451332-500.jpg",
+    "photo-f96451332-960.jpg",
+    "photo-f96451332.jpg"
+   ],
+   "id": "f96451332",
+   "alt": "Living Room in Henderson House",
+   "by": "Noah Wulf",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Living_Room_in_Henderson_House.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f7892806.jpg",
+   "files": [
+    "photo-f7892806-500.jpg",
+    "photo-f7892806-960.jpg",
+    "photo-f7892806.jpg"
+   ],
+   "id": "f7892806",
+   "alt": "Tape measure colored",
+   "by": "Simon A. Eugster",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tape_measure_colored.jpeg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f11294046.jpg",
+   "files": [
+    "photo-f11294046-500.jpg",
+    "photo-f11294046-960.jpg",
+    "photo-f11294046.jpg"
+   ],
+   "id": "f11294046",
+   "alt": "Measuring-tape",
+   "by": "Evan-Amos",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Measuring-tape.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

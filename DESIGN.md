@@ -1,3 +1,32 @@
+# Design (December 2026 redesign)
+
+Each of the four sites now has its own look, dealt with the tasteskill design kit. The home page of
+each site is its own designed page; the tool and chart pages keep their one-column layout but take the
+same palette, fonts and logo colours.
+
+| Site | Palette | Type | Home page |
+|---|---|---|---|
+| Cup & Gram | moss-sand (sand ground, moss green) | Funnel Display and Funnel Sans | `home_cupandgram.py` |
+| Room Math | cobalt-on-sand (builder's paper, blueprint blue) | Instrument Sans | `sites/roommath/home_page.py` |
+| Paw Math | putty-black-teal (neutral ground, one teal) | Geist | `sites/pawmath/home_page.py` |
+| Yarn & Yard | plaster-rose (warm plaster, deep wool rose) | Urbanist | `sites/yarnandyard/home_page.py` |
+
+How it fits together:
+
+- `sites/deals/<site>.html` holds each site's fonts link and `:root` palette. `sites/theme.py` reads it
+  for the inner pages (`sites/base.css` and Cup & Gram's own CSS in `build.py`).
+- `sites/home.py` is the shared home page shell (head, nav, footer, live calculator frame).
+- `sites/kit/assets` is the design kit's CSS and JS, copied unchanged into each site's `public/assets`.
+  Do not edit these files.
+- `static/<site>/` holds the favicon, share image, photographs and photo credits page, copied into
+  each site's output.
+- The photographs are Wikimedia Commons stand-ins, credited on `/credits.html`. Replace them with
+  your own photographs when you have them.
+
+The scheduled page-adding task only adds data and tool pages; it does not need to touch any of this.
+
+---
+
 # Measured Warmth
 
 A design philosophy for tools that live in the kitchen: exact, but never cold.

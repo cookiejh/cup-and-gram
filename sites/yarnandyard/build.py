@@ -22,11 +22,7 @@ TOOLS = [("Yarn Calculator", "Yards for hats, scarves, blankets and more", "/yar
          ("Fabric Calculator", "Yards to meters and width changes", "/fabric-calculator/"),
          ("Yarn Weight Chart", "Lace to jumbo, with needle ranges", "/yarn-weight-chart/")]
 
-S.add("/", "Yarn & Yard – Yarn, Needle & Fabric Calculators",
-      "Free calculators for knitters, crocheters and sewists: yarn yardage by project, skeins to buy, needle and hook sizes, and fabric conversions.",
-      tools(TOOLS) + "<h2>How much yarn do I need?</h2>" + links(plinks),
-      eyebrow="For makers", h1="Enough yarn,<br>never too much.",
-      lede="Plan your next project with quick, practical estimates.")
+S.urls.append("/")  # the home page is written by home_page.py, after CYC below
 
 data_js = "const P=" + json.dumps({p["slug"]: [p["name"], p["yards"]] for p in projects}) + ";"
 yarn_js = data_js + """const p=P[s('p')],r=p[1][s('y')];if(!r){o.innerHTML='<small>'+p[0]+'</small>—<em>not usually made in this weight</em>';return}
@@ -85,6 +81,12 @@ S.add("/crochet-hook-sizes/", "Crochet Hook Size Chart – US Letter to Metric (
 CYC = [("0", "Lace", "1.5–2.25 mm"), ("1", "Super Fine (fingering, sock)", "2.25–3.25 mm"), ("2", "Fine (sport)", "3.25–3.75 mm"),
        ("3", "Light (DK)", "3.75–4.5 mm"), ("4", "Medium (worsted, aran)", "4.5–5.5 mm"), ("5", "Bulky", "5.5–8 mm"),
        ("6", "Super Bulky", "8–12.75 mm"), ("7", "Jumbo", "12.75 mm and up")]
+# The home page is its own design (home_page.py); the tool pages keep the document layout.
+sys.path.insert(0, HERE)
+from home_page import build_home  # noqa: E402
+build_home(S.out, projects, WEIGHTS, CYC, S.url,
+           f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={S.ads}" crossorigin="anonymous"></script>' if S.ads else "")
+
 S.add("/yarn-weight-chart/", "Yarn Weight Chart – Lace to Jumbo With Needle Sizes",
       "Yarn weight categories 0 to 7 (lace, fingering, sport, DK, worsted, bulky, super bulky, jumbo) with recommended knitting needle sizes.",
       table(["Number", "Weight", "Needles"], [list(r) for r in CYC]),

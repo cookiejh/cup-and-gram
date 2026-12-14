@@ -44,11 +44,12 @@ TOOLS = [("Dog Age Calculator", "Dog years to human years by size", "/dog-age-ca
          ("Dog Food Calculator", "Daily calories and cups", "/dog-food-calculator/"),
          ("Cat Food Calculator", "Daily calories for your cat", "/cat-food-calculator/")]
 
-S.add("/", "Paw Math – Dog Age, Cat Age & Pet Food Calculators",
-      "Free pet calculators: dog years to human years by size and breed, cat age, and daily calories for dogs and cats.",
-      tools(TOOLS) + "<h2>Dog age by breed</h2>" + links(breed_links),
-      eyebrow="Pet calculators", h1="How old is your dog,<br>really?",
-      lede="Simple, honest calculators for dog and cat owners. Every result is an estimate; your vet knows your pet best.")
+# The home page is its own design (home_page.py); the tool pages below keep the document layout.
+sys.path.insert(0, HERE)
+from home_page import build_home  # noqa: E402
+build_home(S.out, breeds, SIZES, dog_years, S.url,
+           f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={S.ads}" crossorigin="anonymous"></script>' if S.ads else "")
+S.urls.append("/")
 
 chart_rows = [[f"{a}"] + [str(round(dog_years(a, z))) for z in SIZES] for a in range(1, 17)]
 S.add("/dog-age-calculator/", "Dog Age Calculator – Dog Years to Human Years by Size",

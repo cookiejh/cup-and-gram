@@ -1,0 +1,62 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f120765202-960.jpg",
+   "files": [
+    "photo-f120765202-500.jpg",
+    "photo-f120765202-960.jpg"
+   ],
+   "id": "f120765202",
+   "alt": "Close-up portrait of dog",
+   "by": "Pittigrilli",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Close-up_portrait_of_dog.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f153212735-960.jpg",
+   "files": [
+    "photo-f153212735-500.jpg",
+    "photo-f153212735-960.jpg"
+   ],
+   "id": "f153212735",
+   "alt": "Yellow dog lying on bamboo mat",
+   "by": "Fumikas Sagisavas",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Yellow_dog_lying_on_bamboo_mat.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f169451377.jpg",
+   "files": [
+    "photo-f169451377-500.jpg",
+    "photo-f169451377-960.jpg",
+    "photo-f169451377.jpg"
+   ],
+   "id": "f169451377",
+   "alt": "Dog portrait Budapest",
+   "by": "CONTRERAS Roberto",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dog_portrait_Budapest.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f105184427-960.jpg",
+   "files": [
+    "photo-f105184427-500.jpg",
+    "photo-f105184427-960.jpg"
+   ],
+   "id": "f105184427",
+   "alt": "Playful dog lying on his back (51160180621)",
+   "by": "Ivan Radic",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Playful_dog_lying_on_his_back_(51160180621).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

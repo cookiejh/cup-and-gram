@@ -1,0 +1,48 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f18608466.jpg",
+   "files": [
+    "photo-f18608466-500.jpg",
+    "photo-f18608466-960.jpg",
+    "photo-f18608466.jpg"
+   ],
+   "id": "f18608466",
+   "alt": "Yarn skeins",
+   "by": "Pschemp",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yarn_skeins.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f18608467-960.jpg",
+   "files": [
+    "photo-f18608467-500.jpg",
+    "photo-f18608467-960.jpg"
+   ],
+   "id": "f18608467",
+   "alt": "Worsted wool yarn",
+   "by": "Pschemp",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Worsted_wool_yarn.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f18608463-960.jpg",
+   "files": [
+    "photo-f18608463-500.jpg",
+    "photo-f18608463-960.jpg"
+   ],
+   "id": "f18608463",
+   "alt": "Yarn hanks or skeins",
+   "by": "Pschemp",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yarn_hanks_or_skeins.JPG",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

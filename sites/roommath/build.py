@@ -39,11 +39,12 @@ def paint_needed(l, w, h=8, doors=1, windows=2, coats=2):
 rooms = json.load(open(os.path.join(HERE, "data", "rooms.json")))
 room_links = [(f"{l}×{w} room", f"/paint-for-{l}x{w}-room/") for l, w in rooms]
 
-S.add("/", "Room Math – Free Paint, Tile, Flooring & Mulch Calculators",
-      "Free home improvement calculators: paint, tile, flooring, mulch, concrete and wallpaper. Get exact amounts before you shop.",
-      tools(TOOLS) + "<h2>How much paint for my room?</h2>" + links(room_links),
-      eyebrow="Home project calculators", h1="Buy the right amount,<br>the first time.",
-      lede="Measure once, calculate here, and skip the second trip to the hardware store.")
+# The home page is its own design (home.py); the tool pages below keep the document layout.
+sys.path.insert(0, HERE)
+from home_page import build_home  # noqa: E402
+build_home(S.out, rooms, paint_needed, GAL, DOOR, WINDOW, S.url,
+           f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={S.ads}" crossorigin="anonymous"></script>' if S.ads else "")
+S.urls.append("/")
 
 S.add("/paint-calculator/", "Paint Calculator – How Many Gallons Do I Need?",
       "Calculate how many gallons of paint you need for a room from its length, width, ceiling height, doors, windows and number of coats.",

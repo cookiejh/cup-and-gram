@@ -3,7 +3,8 @@
 Each site has its own build.py that creates a Site and calls site.add(...) for every page,
 then site.finish(). Output goes to sites/<name>/public.
 """
-import html, json, os, shutil
+import html, json, os, re, shutil
+from theme import theme
 from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -36,7 +37,10 @@ class Site:
         self.url = os.environ.get("SITE_URL", default_url).rstrip("/")
         self.ads = os.environ.get("ADSENSE_CLIENT", "")
         self.out = os.path.join(HERE, folder, "public")
-        self.css = open(os.path.join(HERE, "base.css")).read().replace("__ACCENT__", accent).replace("__ACCENTBG__", accent_bg) + EXTRA_CSS
+        # the dealt look of the redesign (sites/deals/<folder>.html); accent and accent_bg are kept for reference only
+        self.fonts, root, self.head = theme(folder)
+        self.css = open(os.path.join(HERE, "base.css"), encoding="utf-8").read().replace("__ROOT__", root) + EXTRA_CSS
+        logo_svg = re.sub(r'stroke="#[0-9A-Fa-f]{6}"', 'style="stroke:var(--accent)"', logo_svg)
         self.logo, self.nav, self.urls = logo_svg, nav, []
         if os.path.exists(self.out):
             shutil.rmtree(self.out)
@@ -54,14 +58,14 @@ class Site:
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{self.url}{path}">{ads}{head}
-{FONTS}<style>{self.css}</style></head><body>
+{self.head}{self.fonts}<style>{self.css}</style></head><body>
 <header><div class="w"><a class="logo" href="/">{self.logo}{esc(self.name)}</a><nav>{nav}</nav></div></header>
 <main class="w">{top}{body}</main>
 <footer><div class="w">© {date.today().year} {esc(self.name)}. {esc(self.tagline)} Results are estimates; check product labels and local conditions.<br><a href="/about/">About</a> · <a href="/privacy/">Privacy</a></div></footer>
 </body></html>"""
         full = os.path.join(self.out, path.strip("/"), "index.html") if path != "/" else os.path.join(self.out, "index.html")
         os.makedirs(os.path.dirname(full), exist_ok=True)
-        open(full, "w").write(doc)
+        open(full, "w", encoding="utf-8").write(doc)
         self.urls.append(path)
 
     def faq(self, pairs):
