@@ -6,10 +6,10 @@ same palette, fonts and logo colours.
 
 | Site | Palette | Type | Home page |
 |---|---|---|---|
-| Cup & Gram | moss-sand (sand ground, moss green) | Funnel Display and Funnel Sans | `home_cupandgram.py` |
-| Room Math | cobalt-on-sand (builder's paper, blueprint blue) | Instrument Sans | `sites/roommath/home_page.py` |
-| Paw Math | putty-black-teal (neutral ground, one teal) | Geist | `sites/pawmath/home_page.py` |
-| Yarn & Yard | plaster-rose (warm plaster, deep wool rose) | Urbanist | `sites/yarnandyard/home_page.py` |
+| Cup & Gram | cream and terracotta (#FFFBEB, accent #9A3412; ui-ux-pro-max Recipe & Cooking) | Funnel Display and Funnel Sans | `home_cupandgram.py` |
+| Room Math | warm grey and amber (#FAF5F2, accent #B45309; ui-ux-pro-max Home & Interior) | Instrument Sans | `sites/roommath/home_page.py` |
+| Paw Math | mint and deep teal (#F0FDFA, accent #0F766E; ui-ux-pro-max Veterinary) | Geist | `sites/pawmath/home_page.py` |
+| Yarn & Yard | blush and wool red (#FEF2F2, accent #B91C1C; ui-ux-pro-max warm craft) | Urbanist | `sites/yarnandyard/home_page.py` |
 
 How it fits together:
 
