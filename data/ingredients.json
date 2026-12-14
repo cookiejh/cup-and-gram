@@ -23,5 +23,8 @@
   {"slug": "table-salt", "name": "Table Salt", "g_per_cup": 288, "note": "Fine table salt. Kosher salt weighs much less per cup."},
   {"slug": "sour-cream", "name": "Sour Cream", "g_per_cup": 230, "note": "Full-fat sour cream."},
   {"slug": "plain-yogurt", "name": "Plain Yogurt", "g_per_cup": 245, "note": "Regular (not Greek) plain yogurt."},
-  {"slug": "shredded-coconut", "name": "Shredded Coconut", "g_per_cup": 85, "note": "Sweetened shredded coconut, loosely packed."}
+  {"slug": "shredded-coconut", "name": "Shredded Coconut", "g_per_cup": 85, "note": "Sweetened shredded coconut, loosely packed."},
+  {"slug": "raisins", "name": "Raisins", "g_per_cup": 149, "note": "Lightly packed into the cup."},
+  {"slug": "molasses", "name": "Molasses", "g_per_cup": 340, "note": "Unsulphured molasses; grease the cup so it slides out."},
+  {"slug": "cornmeal", "name": "Cornmeal", "g_per_cup": 138, "note": "Yellow cornmeal, spooned and leveled."}
 ]

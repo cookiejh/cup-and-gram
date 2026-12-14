@@ -18,5 +18,7 @@
  {"slug":"great-dane","name":"Great Dane","size":"giant","weight":"110–175 lb","life":"7–10 years"},
  {"slug":"shih-tzu","name":"Shih Tzu","size":"small","weight":"9–16 lb","life":"10–18 years"},
  {"slug":"doberman-pinscher","name":"Doberman Pinscher","size":"large","weight":"60–100 lb","life":"10–12 years"},
- {"slug":"chihuahua","name":"Chihuahua","size":"small","weight":"up to 6 lb","life":"14–16 years"}
+ {"slug":"chihuahua","name":"Chihuahua","size":"small","weight":"up to 6 lb","life":"14–16 years"},
+ {"slug":"pomeranian","name":"Pomeranian","size":"small","weight":"3–7 lb","life":"12–16 years"},
+ {"slug":"miniature-schnauzer","name":"Miniature Schnauzer","size":"small","weight":"11–20 lb","life":"12–15 years"}
 ]

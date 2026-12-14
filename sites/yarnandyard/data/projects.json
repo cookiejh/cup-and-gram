@@ -6,5 +6,6 @@
  {"slug":"socks","name":"Socks","size":"adult pair","yards":{"fingering":[350,450],"dk":[300,400]}},
  {"slug":"baby-blanket","name":"Baby Blanket","size":"about 30 × 36 in","yards":{"fingering":[1000,1400],"dk":[900,1200],"worsted":[700,1000],"bulky":[500,700]}},
  {"slug":"throw-blanket","name":"Throw Blanket","size":"about 50 × 60 in","yards":{"fingering":[2500,3200],"dk":[2000,2700],"worsted":[1500,2200],"bulky":[1000,1500]}},
- {"slug":"sweater","name":"Adult Sweater","size":"adult medium, long sleeves","yards":{"fingering":[1800,2200],"dk":[1400,1800],"worsted":[1100,1500],"bulky":[800,1100]}}
+ {"slug":"sweater","name":"Adult Sweater","size":"adult medium, long sleeves","yards":{"fingering":[1800,2200],"dk":[1400,1800],"worsted":[1100,1500],"bulky":[800,1100]}},
+ {"slug":"baby-hat","name":"Baby Hat","size":"about 6–12 months","yards":{"fingering":[150,225],"dk":[100,175],"worsted":[75,125]}}
 ]
