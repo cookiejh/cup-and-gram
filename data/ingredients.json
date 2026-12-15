@@ -26,5 +26,8 @@
   {"slug": "shredded-coconut", "name": "Shredded Coconut", "g_per_cup": 85, "note": "Sweetened shredded coconut, loosely packed."},
   {"slug": "raisins", "name": "Raisins", "g_per_cup": 149, "note": "Lightly packed into the cup."},
   {"slug": "molasses", "name": "Molasses", "g_per_cup": 340, "note": "Unsulphured molasses; grease the cup so it slides out."},
-  {"slug": "cornmeal", "name": "Cornmeal", "g_per_cup": 138, "note": "Yellow cornmeal, spooned and leveled."}
+  {"slug": "cornmeal", "name": "Cornmeal", "g_per_cup": 138, "note": "Yellow cornmeal, spooned and leveled."},
+  {"slug": "cream-cheese", "name": "Cream Cheese", "g_per_cup": 227, "note": "Softened full-fat brick cream cheese; one 8-ounce block is about 1 cup."},
+  {"slug": "chopped-walnuts", "name": "Chopped Walnuts", "g_per_cup": 113, "note": "Coarsely chopped walnut pieces, loosely filled."},
+  {"slug": "graham-cracker-crumbs", "name": "Graham Cracker Crumbs", "g_per_cup": 100, "note": "Finely crushed crumbs, lightly packed, as for a pie crust."}
 ]
