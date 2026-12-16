@@ -29,5 +29,8 @@
   {"slug": "cornmeal", "name": "Cornmeal", "g_per_cup": 138, "note": "Yellow cornmeal, spooned and leveled."},
   {"slug": "cream-cheese", "name": "Cream Cheese", "g_per_cup": 227, "note": "Softened full-fat brick cream cheese; one 8-ounce block is about 1 cup."},
   {"slug": "chopped-walnuts", "name": "Chopped Walnuts", "g_per_cup": 113, "note": "Coarsely chopped walnut pieces, loosely filled."},
-  {"slug": "graham-cracker-crumbs", "name": "Graham Cracker Crumbs", "g_per_cup": 100, "note": "Finely crushed crumbs, lightly packed, as for a pie crust."}
+  {"slug": "graham-cracker-crumbs", "name": "Graham Cracker Crumbs", "g_per_cup": 100, "note": "Finely crushed crumbs, lightly packed, as for a pie crust."},
+  {"slug": "buttermilk", "name": "Buttermilk", "g_per_cup": 227, "note": "Liquid cultured buttermilk, measured in a liquid cup."},
+  {"slug": "light-corn-syrup", "name": "Light Corn Syrup", "g_per_cup": 312, "note": "Clear corn syrup, as used in pecan pie and candy."},
+  {"slug": "pumpkin-puree", "name": "Pumpkin Puree", "g_per_cup": 227, "note": "Plain canned pumpkin, not pumpkin pie filling."}
 ]
