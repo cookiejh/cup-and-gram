@@ -24,5 +24,7 @@
  {"slug":"havanese","name":"Havanese","size":"small","weight":"7–13 lb","life":"14–16 years"},
  {"slug":"maltese","name":"Maltese","size":"small","weight":"under 7 lb","life":"12–15 years"},
  {"slug":"border-collie","name":"Border Collie","size":"medium","weight":"30–55 lb","life":"12–15 years"},
- {"slug":"cocker-spaniel","name":"Cocker Spaniel","size":"medium","weight":"20–30 lb","life":"10–14 years"}
+ {"slug":"cocker-spaniel","name":"Cocker Spaniel","size":"medium","weight":"20–30 lb","life":"10–14 years"},
+ {"slug":"pug","name":"Pug","size":"small","weight":"14–18 lb","life":"13–15 years"},
+ {"slug":"mastiff","name":"Mastiff","size":"giant","weight":"120–230 lb","life":"6–10 years"}
 ]

@@ -32,5 +32,8 @@
   {"slug": "graham-cracker-crumbs", "name": "Graham Cracker Crumbs", "g_per_cup": 100, "note": "Finely crushed crumbs, lightly packed, as for a pie crust."},
   {"slug": "buttermilk", "name": "Buttermilk", "g_per_cup": 227, "note": "Liquid cultured buttermilk, measured in a liquid cup."},
   {"slug": "light-corn-syrup", "name": "Light Corn Syrup", "g_per_cup": 312, "note": "Clear corn syrup, as used in pecan pie and candy."},
-  {"slug": "pumpkin-puree", "name": "Pumpkin Puree", "g_per_cup": 227, "note": "Plain canned pumpkin, not pumpkin pie filling."}
+  {"slug": "pumpkin-puree", "name": "Pumpkin Puree", "g_per_cup": 227, "note": "Plain canned pumpkin, not pumpkin pie filling."},
+  {"slug": "applesauce", "name": "Applesauce", "g_per_cup": 255, "note": "Smooth unsweetened applesauce, often used to replace some oil."},
+  {"slug": "mashed-banana", "name": "Mashed Banana", "g_per_cup": 227, "note": "Ripe bananas mashed smooth; about 2 to 3 medium bananas per cup."},
+  {"slug": "self-rising-flour", "name": "Self-Rising Flour", "g_per_cup": 113, "note": "Flour with baking powder and salt already mixed in."}
 ]
