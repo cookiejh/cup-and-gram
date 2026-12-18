@@ -169,7 +169,7 @@ document.querySelectorAll("[data-goal]").forEach(b=>b.addEventListener("click",(
 """
     write_home(out, STATIC, radius="soft", buttons="pill", ground="sand",
                title="Pace Math: running pace calculators for 5K to marathon",
-               desc="Work out your running pace per mile and per kilometer from a finish time, with even splits and goal pages for the 5K, 10K, half marathon and marathon, free in your browser.",
+               desc="Work out your running pace per mile and per kilometer from a finish time, with even splits and goal pages for the 5K, 10K, half marathon and marathon.",
                url=site_url, css_block=open(os.path.join(ROOT, "sites", "deals", "pacemath.html"), encoding="utf-8").read(),
                moments=("line-carries-colour",), page_css=page_css,
                deal_comment="type: software (a free web tool) · deal: hero triptych, nav-cards, close-type, footer-dark, rhythm space, buttons pill, mark: the client's stopwatch logo, ground sand · palette three-stones, type geist · moments: line-carries-colour (#splits) · no shader effect",

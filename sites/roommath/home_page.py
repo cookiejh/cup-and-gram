@@ -160,7 +160,7 @@ document.querySelectorAll("[data-room]").forEach(b=>b.addEventListener("click",(
 """
     write_home(out, STATIC, radius="sharp", buttons="solid", ground="sand",
                title="Room Math: paint, tile and mulch calculators for DIY projects",
-               desc="Work out the gallons of paint for a room, the tiles and boxes for a floor, and the bags of mulch or concrete for a project, with free calculators that run in your browser.",
+               desc="Work out the gallons of paint for a room, the tiles and boxes for a floor, and the bags of mulch or concrete for a project, all free.",
                url=site_url, css_block=open(os.path.join(ROOT, "sites", "deals", "roommath.html"), encoding="utf-8").read(),
                moments=("liquid-hover",), page_css=page_css,
                deal_comment="type: software (a free web tool) · deal: hero triptych, nav-mega, close-word, footer-statement, rhythm space, buttons solid, mark: the client's house logo, ground sand · palette cobalt-on-sand, type instrument · moments: liquid-hover (#method) · no shader effect",

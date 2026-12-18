@@ -145,7 +145,7 @@ document.querySelectorAll("[data-bed]").forEach(b=>b.addEventListener("click",()
 """
     write_home(out, STATIC, radius="soft", buttons="solid", ground="sand",
                title="Garden Math: raised bed soil calculator for home gardeners",
-               desc=f"Work out how much soil a raised bed takes in cubic feet, cubic yards and bags, with charts for {n} bed sizes, plant spacing, square foot gardening and compost, free in your browser.",
+               desc=f"Work out how much soil a raised bed takes in cubic feet, cubic yards and bags, with charts for {n} bed sizes, plant spacing, square foot gardening and compost.",
                url=site_url, css_block=open(os.path.join(ROOT, "sites", "deals", "gardenmath.html"), encoding="utf-8").read(),
                moments=("line-carries-colour",), page_css=page_css,
                deal_comment="type: software (a free web tool) · deal: hero film (a photograph, no film), nav-cards, close-type, footer-statement, rhythm dark-band (#squares), buttons solid, mark: the client's leaf logo, ground sand · palette clay-pine, type geist · moments: line-carries-colour (#squares) · no shader effect",

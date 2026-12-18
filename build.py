@@ -70,6 +70,7 @@ footer a{color:var(--soft)}
 # the dealt look of the redesign (sites/deals/cupandgram.html), shared with the home page
 sys.path.insert(0, os.path.join(ROOT, "sites"))
 from theme import theme  # noqa: E402
+from common import short_title, seo_head, sitemap_and_robots, indexnow, qa, SISTERS  # noqa: E402
 THEME_FONTS, THEME_ROOT, THEME_HEAD = theme("cupandgram")
 CSS = CSS.replace("__ROOT__", THEME_ROOT)
 
@@ -78,6 +79,9 @@ LOGO = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width
         '<path d="M8 10h3M8 13h2M8 16h3" style="stroke:var(--accent)"/></svg>')
 
 def page(title, desc, body, path, extra_head=""):
+    title = short_title(title)
+    if "noindex" not in extra_head:
+        extra_head = seo_head(SITE_NAME, SITE_URL, path, title, desc) + extra_head
     ads = f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>' if ADSENSE_CLIENT else ""
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -171,17 +175,20 @@ function sc(){const k=(+n.value||0)/(+o.value||1);r.textContent=t.value.split('\
 <script>function ot(){{const v=+tf.value||0;let c=tu.value==='f'?(v-32)*5/9:v,f=tu.value==='f'?v:v*9/5+32;to.innerHTML='<small>'+Math.round(f)+'°F in Celsius</small>'+Math.round(c)+'°C<em>fan oven '+Math.round(c-20)+'°C</em>'}}ot()</script>
 <h2>Oven temperature chart</h2><table><tr><th>Fahrenheit</th><th>Celsius</th><th>Fan oven</th><th>Gas mark</th></tr>{rows}</table>""", "/oven-temperature/"))
 
-    write("/about/", page(f"About {SITE_NAME}", f"About {SITE_NAME}.",
-        f"<p class='eyebrow'>{SITE_NAME}</p><h1>About</h1><div class='ticks'></div><p>{SITE_NAME} is a free set of kitchen conversion tools for home bakers and cooks. Weights are typical averages for US cup measurements; your results can vary with how you fill the cup.</p>", "/about/"))
-    write("/privacy/", page("Privacy Policy", "Privacy policy.",
+    write("/about/", page(f"About {SITE_NAME} – Free Kitchen Conversions", f"{SITE_NAME} is a free set of kitchen conversion tools: cups to grams, recipe scaling and oven temperatures. How the numbers are worked out.",
+        f"<p class='eyebrow'>{SITE_NAME}</p><h1>About</h1><div class='ticks'></div><p>{SITE_NAME} is a free set of kitchen conversion tools for home bakers and cooks. Weights are typical averages for US cup measurements; your results can vary with how you fill the cup.</p>" + "<h2>More free calculators</h2><ul class='steps'>" + "".join(f"<li><a href='{u}/'>{n}</a> – {d}</li>" for n, u, d in SISTERS if n != SITE_NAME) + "</ul>", "/about/"))
+    write("/privacy/", page(f"Privacy Policy – {SITE_NAME}", f"How {SITE_NAME} handles privacy: no accounts, no personal data, conversions run in your browser.",
         f"<p class='eyebrow'>{SITE_NAME}</p><h1>Privacy Policy</h1><div class='ticks'></div><p>{SITE_NAME} does not ask for or store personal information. All calculations run in your browser.</p>"
         "<p>We may use third-party advertising, such as Google AdSense. Google and its partners use cookies to serve ads based on your visits to this and other websites. "
         "You can opt out of personalized advertising at <a href='https://adssettings.google.com'>Google Ads Settings</a>.</p>", "/privacy/"))
 
-    today = date.today().isoformat()
-    sm = "".join(f"<url><loc>{SITE_URL}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls)
-    open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
-    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
+    write("/404/", page(f"Page not found – {SITE_NAME}", "This page does not exist.",
+        f"<p class='eyebrow'>{SITE_NAME}</p><h1>Page not found</h1><div class='ticks'></div><p>That page could not be found. It may have moved.</p>"
+        "<p><a href='/'>Go to the converter</a> or pick an ingredient from the home page.</p>", "/404/", '<meta name="robots" content="noindex">'))
+    os.replace(os.path.join(OUT, "404", "index.html"), os.path.join(OUT, "404.html"))
+    os.rmdir(os.path.join(OUT, "404"))
+    sitemap_and_robots(OUT, SITE_URL, urls)
+    indexnow(SITE_URL, OUT, urls)
     print(f"built {len(urls)} pages")
 
 if __name__ == "__main__":

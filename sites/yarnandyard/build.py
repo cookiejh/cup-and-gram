@@ -1,7 +1,7 @@
 """Yarn & Yard: knitting, crochet and sewing calculators. Run: python3 sites/yarnandyard/build.py"""
 import json, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from common import Site, card, field, select, table, links, tools, fmt, esc
+from common import Site, card, field, select, table, links, tools, fmt, esc, qa
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOGO = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">'
@@ -11,6 +11,7 @@ S = Site("yarnandyard", "Yarn & Yard", "https://yarnandyard.pages.dev", "#8A4F7D
          [("Yarn", "/yarn-calculator/"), ("Needles", "/knitting-needle-sizes/"), ("Fabric", "/fabric-calculator/")],
          "Free knitting, crochet and sewing calculators.")
 
+SKEIN = {"fingering": 400, "dk": 230, "worsted": 210, "bulky": 125}  # typical yards in a 100 g skein
 WEIGHTS = {"fingering": "Fingering (1)", "dk": "DK (3)", "worsted": "Worsted (4)", "bulky": "Bulky (5)"}
 projects = json.load(open(os.path.join(HERE, "data", "projects.json")))
 plinks = [(f"Yarn for {p['name'].lower()}", f"/how-much-yarn-for-{p['slug']}/") for p in projects]
@@ -53,9 +54,16 @@ for p in projects:
           + yarn_card(p["slug"], "worsted" if "worsted" in p["yards"] else "dk")
           + "<h2>By yarn weight</h2>" + table(["Yarn weight", "Yards", "Meters"], trows)
           + "<p class='note'>Buy one extra skein from the same dye lot, so you never run short with a color mismatch.</p>"
+          + "<h2>How many skeins to buy</h2>" + table(["Yarn weight", "Typical skein", "Skeins"],
+              [[WEIGHTS[k], f"{SKEIN[k]} yd", str(-(-v[1] // SKEIN[k]))] for k, v in p["yards"].items()])
+          + "<p>Skein counts use the top of each range and a typical 100 g skein. Labels vary a lot, so divide by the yardage printed on your yarn, "
+            "or use the <a href='/skein-calculator/'>skein calculator</a>.</p>"
+          + qa([(f"How much yarn do I need for a {name_l}?", f"About {w[0]}–{w[1]} yards of {wname} yarn for a {esc(p['size'])} {esc(name_l)}."),
+                (f"How many skeins of {wname} yarn for a {name_l}?", f"About {-(-w[1] // SKEIN['worsted' if wname == 'worsted' else 'dk'])} skeins of {SKEIN['worsted' if wname == 'worsted' else 'dk']} yards each, plus one spare from the same dye lot."),
+                (f"Does a crocheted {name_l} use more yarn?", "Yes. Crochet usually takes about 20–30% more yarn than knitting the same item at a similar gauge."),
+                ("Can I use a different yarn weight than my pattern says?", "Only if you match the pattern's gauge. Knit a swatch first; a different weight changes the size, drape and the yardage you need.")])
           + "<h2>Other projects</h2>" + links([x for x in plinks if x[1] != path]),
-          eyebrow="Yarn", h1=f"Yarn for a {esc(p['name'])}",
-          head=S.faq([(f"How much yarn do I need for a {name_l}?", f"About {w[0]}–{w[1]} yards of {wname} yarn for a {p['size']} {name_l}.")]))
+          eyebrow="Yarn", h1=f"Yarn for a {esc(p['name'])}", crumbs=[("Yarn Calculator", S.url + "/yarn-calculator/")])
 
 S.add("/skein-calculator/", "Skein Calculator – How Many Skeins of Yarn Do I Need?",
       "Calculate how many skeins or balls of yarn to buy from the yardage your pattern needs and the yards per skein on the label.",

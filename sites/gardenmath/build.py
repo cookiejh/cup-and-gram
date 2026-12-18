@@ -1,7 +1,7 @@
 """Garden Math: raised bed and planting calculators. Run: python3 sites/gardenmath/build.py"""
 import json, os, shutil, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from common import Site, card, field, select, table, links, tools, fmt, esc
+from common import Site, card, field, select, table, links, tools, fmt, esc, qa
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOGO = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">'
@@ -57,9 +57,18 @@ for l, w in beds:
           f"({cy:.2f} cubic yards), or about {-(-cf // 2):.0f} bags of 2 cu ft.</p>" + soil_card(l, w)
           + "<h2>By depth</h2>" + table(["Depth", "Volume", "Cubic yards", "1.5 cu ft bags", "2 cu ft bags"], rows)
           + f"<p class='note'>In square foot gardening, a {l}×{w} bed has {l*w} squares.</p>"
+          + f"<h2>How this is worked out</h2><p>Volume is length × width × depth. A {l}×{w} ft bed is {l*w} sq ft, and 12 inches is 1 ft, so it holds "
+            f"{l*w} × 1 = {fmt(cf)} cubic feet. There are 27 cubic feet in a cubic yard, so that is {cy:.2f} yd³. Bagged soil is sold by the cubic foot, "
+            "while bulk soil from a landscape yard is sold by the cubic yard, which is usually cheaper once you need more than a yard or so.</p>"
+          + "<h2>What to fill it with</h2><ul class='steps'><li>A common mix is roughly 60% screened topsoil and 40% compost, or a bagged raised-bed mix.</li>"
+            "<li>Square foot gardeners often use equal parts compost, peat moss or coconut coir, and vermiculite.</li>"
+            "<li>Most vegetables do well in 8–12 inches of good soil; carrots, parsnips and potatoes like 12 inches or more.</li>"
+            "<li>Soil settles, so expect to top it up by an inch or two after the first season.</li></ul>"
+          + qa([(f"How much soil do I need for a {l}x{w} raised bed?", f"{fmt(cf)} cubic feet ({cy:.2f} cubic yards) to fill it 12 inches deep."),
+                (f"How many bags of soil for a {l}x{w} raised bed?", f"About {-(-cf // 1.5):.0f} bags of 1.5 cu ft or {-(-cf // 2):.0f} bags of 2 cu ft at 12 inches deep. Buy 10–20% extra for settling."),
+                (f"How much soil for a {l}x{w} bed 6 inches deep?", f"{fmt(soil(l, w, 6)[0])} cubic feet, about {-(-soil(l, w, 6)[0] // 2):.0f} bags of 2 cu ft.")])
           + "<h2>Other bed sizes</h2>" + links([x for x in blinks if x[1] != path]),
-          eyebrow="Raised bed soil", h1=f"Soil for a {l}×{w} Raised Bed",
-          head=S.faq([(f"How much soil do I need for a {l}x{w} raised bed?", f"{fmt(cf)} cubic feet ({cy:.2f} cubic yards) to fill it 12 inches deep.")]))
+          eyebrow="Raised bed soil", h1=f"Soil for a {l}×{w} Raised Bed", crumbs=[("Soil Calculator", S.url + "/raised-bed-soil-calculator/")])
 
 S.add("/plant-spacing-calculator/", "Plant Spacing Calculator – How Many Plants Fit in a Bed?",
       "Calculate how many plants fit in a garden bed at a given spacing, in a square grid or a staggered (triangular) layout.",

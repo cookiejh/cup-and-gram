@@ -1,7 +1,7 @@
 """Brew Ratio: coffee brewing calculators. Run: python3 sites/brewratio/build.py"""
 import json, os, shutil, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from common import Site, card, field, select, table, links, tools, fmt, esc
+from common import Site, card, field, select, table, links, tools, fmt, esc, qa
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOGO = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">'
@@ -33,7 +33,10 @@ S.urls.append("/")
 
 S.add("/coffee-ratio-calculator/", "Coffee to Water Ratio Calculator – Grams and Tablespoons",
       "Calculate how much coffee to use for any amount of water at your chosen ratio, in grams and tablespoons.",
-      ratio_card() + "<p class='note'>Lower ratio numbers (1:12) make stronger coffee; higher numbers (1:18) make lighter coffee. 1 ml of water weighs 1 gram.</p>"
+      ratio_card() + qa([("What is the golden coffee ratio?", "Around 1:16 to 1:18 for filter coffee, roughly 55–60 g of coffee per liter of water. It is a starting point; adjust to taste."),
+                         ("Do I measure water in grams or ml?", "Either. 1 ml of water weighs 1 gram, so the numbers are the same."),
+                         ("How many grams is a tablespoon of coffee?", f"About {G_PER_TBSP:g} g for a level tablespoon of medium-ground coffee, though it varies with grind and roast.")])
+      + "<p class='note'>Lower ratio numbers (1:12) make stronger coffee; higher numbers (1:18) make lighter coffee. 1 ml of water weighs 1 gram.</p>"
       + "<h2>By brew method</h2>" + links(mlinks),
       eyebrow="Ratio", h1="Coffee Ratio Calculator", lede="Enter your water and ratio to get the dose of coffee.")
 
@@ -59,9 +62,14 @@ for m in methods:
           f"<p class='answer'><strong>Start at 1:{m['ratio']} for {esc(m['name'].lower())}: {fmt(500 / m['ratio'])} g of coffee for 500 ml of water.</strong> "
           f"Most people like somewhere in {esc(m['range'])}, with a {esc(m['grind'].lower())} grind.</p>" + ratio_card(500, "ml", m["ratio"])
           + "<h2>Amounts</h2>" + table(["Water", "Coffee", "Tablespoons"], rows) + f"<p class='note'>{esc(m['note'])}</p>"
+          + f"<h2>Dialing it in</h2><p>A ratio of 1:{m['ratio']} means 1 gram of coffee for every {m['ratio']} grams of water (1 ml of water weighs 1 g). "
+            "If the cup tastes weak or sour, use a little more coffee or grind a step finer. If it tastes harsh or bitter, use a little less coffee or grind a step coarser. "
+            "Change one thing at a time so you can tell what made the difference.</p>"
+          + qa([(f"What is the coffee to water ratio for {m['name'].lower()}?", f"Start at 1:{m['ratio']}, within a range of {esc(m['range'])}."),
+                (f"How much coffee for 1 liter of {m['name'].lower()}?", f"About {fmt(1000 / m['ratio'])} g of coffee for 1,000 ml of water at 1:{m['ratio']}."),
+                (f"What grind is best for {m['name'].lower()}?", f"{esc(m['grind'])}. Adjust finer for more strength and coarser if the coffee turns bitter.")])
           + "<h2>Other methods</h2>" + links([x for x in mlinks if x[1] != path]),
-          eyebrow="Brew method", h1=f"{esc(m['name'])} Ratio",
-          head=S.faq([(f"What is the coffee to water ratio for {m['name'].lower()}?", f"Start at 1:{m['ratio']}, within a range of {m['range']}.")]))
+          eyebrow="Brew method", h1=f"{esc(m['name'])} Ratio", crumbs=[("Coffee Ratio Chart", S.url + "/coffee-ratio-chart/")])
 
 for c in CUPS:
     path = f"/coffee-for-{c}-cups/"
@@ -76,6 +84,9 @@ for c in CUPS:
                    ["Mug (8 fl oz)", f"{fmt(mug)} ml", f"{fmt(g8)} g", fmt(g8 / G_PER_TBSP)]])
           + ratio_card(round(oz6), "ml", 17)
           + "<p class='note'>Many coffee makers count a “cup” as 5–6 fl oz, smaller than a typical mug, so a 12-cup carafe holds about 60–72 fl oz.</p>"
+          + qa([(f"How many scoops of coffee for {c} cup{'s' if c > 1 else ''}?", f"About {fmt(g6 / G_PER_TBSP / 2)} standard 2-tablespoon scoops ({fmt(g6 / G_PER_TBSP)} level tablespoons) for {c} coffee-maker cup{'s' if c > 1 else ''}."),
+                (f"How much coffee for {c} mug{'s' if c > 1 else ''}?", f"For {c} full 8 oz mug{'s' if c > 1 else ''}, use about {fmt(g8)} g of coffee at a 1:16 ratio."),
+                ("How do I make the coffee stronger?", "Use a lower ratio number, such as 1:15 instead of 1:17, which means more coffee for the same water.")])
           + "<h2>Other amounts</h2>" + links([x for x in clinks if x[1] != path]),
           eyebrow="Coffee by the cup", h1=f"Coffee for {c} Cup{'s' if c > 1 else ''}")
 

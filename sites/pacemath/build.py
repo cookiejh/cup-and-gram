@@ -1,7 +1,7 @@
 """Pace Math: running pace calculators. Run: python3 sites/pacemath/build.py"""
 import json, os, shutil, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from common import Site, card, field, select, table, links, tools, esc
+from common import Site, card, field, select, table, links, tools, esc, qa
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOGO = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">'
@@ -51,7 +51,10 @@ S.urls.append("/")
 
 S.add("/pace-calculator/", "Running Pace Calculator – Pace per Mile and per Km",
       "Calculate your running pace per mile and per kilometer from your finish time for a 5K, 10K, half marathon, marathon or mile.",
-      pace_card() + "<h2>Popular goals</h2>" + links(tlinks),
+      pace_card() + qa([("How is running pace calculated?", "Pace is your finish time divided by the distance. For example, a 25:00 5K is 25 minutes ÷ 5 km = 5:00 per km, or 8:03 per mile."),
+                        ("What is the difference between pace and speed?", "Pace is time per distance (minutes per mile or km). Speed is distance per time (mph or km/h). Runners usually talk in pace; treadmills usually show speed."),
+                        ("How many miles is a half marathon?", "13.1 miles (21.0975 km). A marathon is 26.2 miles (42.195 km).")])
+      + "<h2>Popular goals</h2>" + links(tlinks),
       eyebrow="Pace", h1="Pace Calculator", lede="Enter a distance and finish time to get your average pace.")
 
 S.add("/finish-time-calculator/", "Race Finish Time Calculator – Predict Your Time From Pace",
@@ -65,7 +68,7 @@ rows = []
 for p in range(6 * 60, 14 * 60 + 1, 30):
     pk = p / KM_PER_MI
     rows.append([f"{hms(p)} /mi", f"{hms(pk)} /km"] + [hms(pk * d, True) if d > 15 else hms(pk * d) for _, d in RACES.values()])
-S.add("/race-pace-chart/", "Race Pace Chart – 5K, 10K, Half Marathon and Marathon Times by Pace",
+S.add("/race-pace-chart/", "Race Pace Chart – 5K, 10K, Half & Marathon Times",
       "Finish times for 5K, 10K, half marathon and marathon at every pace from 6:00 to 14:00 per mile.",
       table(["Pace /mi", "Pace /km", "5K", "10K", "Half", "Marathon"], rows),
       eyebrow="Chart", h1="Race Pace Chart", lede="Finish times at an even pace, from 6:00 to 14:00 per mile.")
@@ -86,15 +89,20 @@ for r, m in targets:
     miles = km / KM_PER_MI
     split_mi = [[f"Mile {i}", hms(pm * i, sec >= 3600)] for i in range(1, int(miles) + 1)] + [[name + " finish", clock]]
     split_km = [[f"{i} km", hms(pk * i, sec >= 3600)] for i in (1, 2, 3, 4, 5, 10, 15, 20, 21.0975, 25, 30, 35, 40, 42.195) if i <= km]
-    S.add(path, f"{name} in {word}: Pace per Mile and Km, With Splits",
+    S.add(path, f"{name} in {word}: Pace per Mile and Km",
           f"To run a {name} in {word} you need a {hms(pm)} per mile pace ({hms(pk)} per km). Mile and kilometer splits included.",
           f"<p class='answer'><strong>To run a {name} in {word}, hold about {hms(pm)} per mile ({hms(pk)} per km).</strong> "
           f"That is {(km / (sec / 3600)) / KM_PER_MI:.1f} mph.</p>" + pace_card(str(km) if km != 21.0975 else "21.0975", clock)
           + f"<div class='cols' style='display:grid;grid-template-columns:1fr 1fr;gap:24px'><div><h2>Mile splits</h2>{table(['Split', 'Time'], split_mi)}</div>"
             f"<div><h2>Km splits</h2>{table(['Split', 'Time'], split_km)}</div></div>"
+          + f"<h2>Running it on race day</h2><p>A {name} is {km:g} km ({miles:.2f} miles). Finishing in {word} means covering each kilometer in {hms(pk)} "
+            f"and each mile in {hms(pm)}. Most runners do best starting a few seconds per mile slower than goal pace and finishing slightly faster "
+            "(a negative split), rather than banking time early. GPS watches often measure a little long on real courses, so aim a touch quicker than the number on this page.</p>"
+          + qa([(f"What pace do I need to run a {name} in {word}?", f"About {hms(pm)} per mile, or {hms(pk)} per kilometer."),
+                (f"What treadmill speed is a {word} {name}?", f"About {(km / (sec / 3600)) / KM_PER_MI:.1f} mph, or {km / (sec / 3600):.1f} km/h."),
+                (f"What should my halfway split be for a {word} {name}?", f"At an even pace, you reach halfway in about {hms(sec / 2, sec >= 3600)}. Being a few seconds slower than that is a sensible plan.")])
           + "<h2>Other goals</h2>" + links([x for x in tlinks if x[1] != path]),
-          eyebrow=f"{name} pace", h1=f"{name} in {word}",
-          head=S.faq([(f"What pace do I need to run a {name} in {word}?", f"About {hms(pm)} per mile, or {hms(pk)} per kilometer.")]))
+          eyebrow=f"{name} pace", h1=f"{name} in {word}", crumbs=[("Pace Calculator", S.url + "/pace-calculator/")])
 
 S.finish("Pace Math is a free set of calculators for runners. Times assume an even pace; hills, weather and course length change real results.")
 shutil.copy(os.path.join(HERE, "..", "..", "static", "pacemath", "favicon.svg"), S.out)

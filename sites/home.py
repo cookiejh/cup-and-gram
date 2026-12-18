@@ -151,6 +151,12 @@ def faq(qas, lede, link, visual=""):
             f'<div class="faq span-6 start-7">{items}</div></div></section>')
 
 
+def website_ld(title, desc, url):
+    import json
+    name = title.split(" – ")[0].split(":")[0]
+    return json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": name, "url": url + "/", "description": desc})
+
+
 def write_home(out, static, *, lang="en", radius, buttons, ground=None, title, desc, url, css_block, moments=(), page_css="",
                deal_comment, nav, main, footer, ads="", head_extra=""):
     gattr = f' data-ground="{ground}"' if ground else ""
@@ -172,6 +178,9 @@ def write_home(out, static, *, lang="en", radius, buttons, ground=None, title, d
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{url}/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="{url}/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script type="application/ld+json">{website_ld(title, desc, url)}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="{theme}">
 <link rel="canonical" href="{url}/">

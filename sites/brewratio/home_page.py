@@ -158,8 +158,8 @@ document.querySelectorAll("[data-m]").forEach(b=>b.addEventListener("click",()=>
 @media (max-width:430px){html .nav:not(.is-open) .nav__actions{display:none}html .nav:not(.is-open) .nav__actions + .nav__toggle{margin-left:auto}}
 """
     write_home(out, STATIC, radius="soft", buttons="pill", ground="sand",
-               title="Brew Ratio: coffee to water ratio calculator for every brew method",
-               desc=f"Work out the grams of coffee for any amount of water, with starting ratios for {n} brew methods, coffee by the cup and grams to tablespoons, free in your browser.",
+               title="Brew Ratio: coffee to water ratio calculator for every method",
+               desc=f"Work out the grams of coffee for any amount of water, with starting ratios for {n} brew methods, coffee by the cup and grams to tablespoons.",
                url=site_url, css_block=open(os.path.join(ROOT, "sites", "deals", "brewratio.html"), encoding="utf-8").read(),
                moments=("liquid-hover",), page_css=page_css,
                deal_comment="type: software (a free web tool) · deal: hero collage, nav-centre, close-word, footer-statement, rhythm space, buttons pill, mark: the client's cup logo, ground sand · palette flour-terracotta, type onest · moments: liquid-hover (#dose) · no shader effect",

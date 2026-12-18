@@ -1,7 +1,7 @@
 """Paw Math: dog and cat calculators. Run: python3 sites/pawmath/build.py"""
-import json, os, sys
+import json, os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from common import Site, card, field, select, table, links, tools, fmt, esc
+from common import Site, card, field, select, table, links, tools, fmt, esc, qa
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOGO = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">'
@@ -51,11 +51,19 @@ build_home(S.out, breeds, SIZES, dog_years, S.url,
            f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={S.ads}" crossorigin="anonymous"></script>' if S.ads else "")
 S.urls.append("/")
 
+def senior(life):
+    nums = [int(x) for x in re.findall(r"\d+", life)]
+    return round(sum(nums[:2]) / len(nums[:2]) * 0.75) if nums else None
+
+
 chart_rows = [[f"{a}"] + [str(round(dog_years(a, z))) for z in SIZES] for a in range(1, 17)]
 S.add("/dog-age-calculator/", "Dog Age Calculator – Dog Years to Human Years by Size",
       "Convert your dog's age to human years. Small, medium, large and giant dogs age at different rates.",
       dog_card() + "<h2>Dog years chart</h2>" + table(["Dog age", "Small", "Medium", "Large", "Giant"], chart_rows)
       + "<p class='note'>The old “multiply by 7” rule is a myth. Dogs mature quickly in their first two years, and larger breeds age faster after that.</p>"
+      + qa([("Is one dog year really seven human years?", "No. Dogs mature much faster in their first two years, then age more slowly. Size matters too: large and giant dogs age faster later in life than small dogs."),
+            ("How old is a 1 year old dog in human years?", "About 15 human years for most dogs, roughly the age of a young teenager."),
+            ("Which size group is my dog?", "Small is up to 20 lb, medium 21–50 lb, large 51–100 lb and giant over 100 lb, using your dog's adult weight.")])
       + "<h2>By breed</h2>" + links(breed_links),
       eyebrow="Dogs", h1="Dog Age Calculator", lede="Dogs grow up fast in the first two years, then age at a pace set by their size.")
 
@@ -68,10 +76,17 @@ for b in breeds:
           f"<p class='answer'><strong>A 5 year old {esc(b['name'])} is about {five} in human years.</strong> "
           f"{esc(b['name'])}s are a {b['size']} breed, typically {esc(b['weight'])}, with a usual life expectancy of {esc(b['life'])}.</p>"
           + dog_card(b["size"]) + f"<h2>{esc(b['name'])} age chart</h2>" + table(["Dog age", "Human years"], rows)
+          + f"<h2>How {esc(b['name'])} years are counted</h2><p>Dogs grow up fast. A {esc(b['name'])}'s first year equals about {SIZES[b['size']][1]} human years "
+            f"and the second brings it to about {SIZES[b['size']][2]}. After that, a {b['size']} dog ages roughly {SIZES[b['size']][3]} human years for each calendar year. "
+            "Bigger dogs age faster in later life, which is why there is no single “multiply by 7” rule.</p>"
+            + (f"<p>Veterinary guidelines often treat the last quarter of a dog's expected lifespan as its senior years. With a typical lifespan of {esc(b['life'])}, "
+               f"a {esc(b['name'])} can be thought of as a senior from about age {senior(b['life'])}, when regular check-ups become more important.</p>" if senior(b['life']) else "")
+          + qa([(f"How old is a 5 year old {b['name']} in human years?", f"About {five} human years."),
+                (f"How old is a 10 year old {b['name']} in human years?", f"About {round(dog_years(10, b['size']))} human years."),
+                (f"How long do {b['name']}s live?", f"Typically {esc(b['life'])}. Genetics, weight, exercise and vet care all make a difference."),
+                (f"How big does a {b['name']} get?", f"Adult {esc(b['name'])}s are typically {esc(b['weight'])}, which puts them in the {b['size']} size group for age estimates.")])
           + "<h2>Other breeds</h2>" + links([x for x in breed_links if x[1] != p]),
-          eyebrow="Dog age by breed", h1=f"{esc(b['name'])} Age in Human Years",
-          head=S.faq([(f"How old is a 5 year old {b['name']} in human years?", f"About {five} human years."),
-                      (f"How long do {b['name']}s live?", f"Typically {b['life']}.")]))
+          eyebrow="Dog age by breed", h1=f"{esc(b['name'])} Age in Human Years", crumbs=[("Dog Age Calculator", S.url + "/dog-age-calculator/")])
 
 cat_rows = [[str(a), str(15 if a == 1 else 24 + 4 * (a - 2))] for a in range(1, 21)]
 S.add("/cat-age-calculator/", "Cat Age Calculator – Cat Years to Human Years",

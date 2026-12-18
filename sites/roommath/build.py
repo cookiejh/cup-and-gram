@@ -1,7 +1,7 @@
 """Room Math: home improvement material calculators. Run: python3 sites/roommath/build.py"""
 import json, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from common import Site, card, field, select, table, links, tools, fmt, esc
+from common import Site, card, field, select, table, links, tools, fmt, esc, qa
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOGO = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">'
@@ -51,7 +51,10 @@ S.add("/paint-calculator/", "Paint Calculator – How Many Gallons Do I Need?",
       paint_card() + f"<h2>How it works</h2><ul class='steps'><li>Wall area = perimeter × ceiling height.</li>"
       f"<li>Each door removes about {DOOR} sq ft and each window about {WINDOW} sq ft.</li>"
       f"<li>One gallon covers about {GAL} sq ft per coat on smooth, primed walls. Textured or porous surfaces need more.</li></ul>"
-      "<h2>Paint for common room sizes</h2>" + links(room_links),
+      + qa([("How many square feet does a gallon of paint cover?", f"About {GAL} sq ft per coat on smooth, primed walls. Textured or porous surfaces cover less."),
+          ("How do I measure a room for paint?", "Measure the length and width of the floor and the ceiling height. The calculator works out the wall area from the perimeter and takes off doors and windows."),
+          ("Should I include the ceiling?", "No. This calculator is for walls. A ceiling's area is simply length × width, and ceiling paint is usually bought separately.")])
+      + "<h2>Paint for common room sizes</h2>" + links(room_links),
       eyebrow="Paint", h1="Paint Calculator", lede="Enter your room size to see how many gallons of wall paint to buy.")
 
 for l, w in rooms:
@@ -64,10 +67,20 @@ for l, w in rooms:
           f"({fmt(one)} gallons for one coat). That assumes one door and two windows, with about {round(area)} sq ft of paintable wall.</p>"
           + paint_card(l, w) + "<h2>By ceiling height (2 coats)</h2>" + table(["Ceiling", "Wall area", "Paint"], rows)
           + f"<p class='note'>Ceilings are extra: a {l}×{w} ceiling is {l*w} sq ft, about {fmt(l*w/GAL)} gallon per coat.</p>"
+          + f"<h2>How this is worked out</h2><p>The four walls of a {l}×{w} ft room add up to {2*(l+w)} ft of perimeter. At an 8 ft ceiling height "
+            f"that is {2*(l+w)*8} sq ft of wall. Taking off about {DOOR} sq ft for one door and {WINDOW} sq ft for each of two windows leaves "
+            f"about {round(area)} sq ft to paint. One gallon of interior wall paint covers roughly {GAL} sq ft per coat on smooth, primed walls, "
+            f"so two coats need about {round(area*2)} ÷ {GAL} = {fmt(gal)} gallons.</p>"
+          + "<h2>Before you buy</h2><ul class='steps'><li>Round up to whole gallons. A little leftover paint is useful for touch-ups later.</li>"
+            "<li>Prime new drywall, patched areas, or walls where you are covering a dark color with a light one. Primer can save a finish coat.</li>"
+            "<li>Rough, textured or very porous walls soak up more paint, so check the coverage range printed on the can and plan toward the low end.</li>"
+            "<li>Trim, doors and ceilings usually take a different sheen or color, so buy those separately.</li></ul>"
+          + qa([(f"How much paint do I need for a {l}x{w} room?", f"About {fmt(gal)} gallons for two coats on 8 ft walls with one door and two windows, or {fmt(one)} gallons for a single coat."),
+                (f"How much paint for a {l}x{w} room with 9 ft ceilings?", f"About {fmt(max(0,2*(l+w)*9-DOOR-2*WINDOW)*2/GAL)} gallons for two coats."),
+                (f"How much paint for the ceiling of a {l}x{w} room?", f"The ceiling is {l*w} sq ft, so about {fmt(l*w/GAL)} gallon per coat, or {fmt(l*w*2/GAL)} gallons for two coats."),
+                ("Do I need two coats of paint?", "Usually yes. Two coats give even color and better durability, especially when changing colors. A single coat can be enough when repainting the same color over a sound, clean surface.")])
           + "<h2>Other room sizes</h2>" + links([x for x in room_links if x[1] != f"/paint-for-{l}x{w}-room/"]),
-          eyebrow="Paint", h1=f"Paint for a {l}×{w} Room",
-          head=S.faq([(f"How much paint do I need for a {l}x{w} room?",
-                       f"About {fmt(gal)} gallons for two coats on walls with 8 ft ceilings, one door and two windows.")]))
+          eyebrow="Paint", h1=f"Paint for a {l}×{w} Room", crumbs=[("Paint Calculator", S.url + "/paint-calculator/")])
 
 S.add("/tile-calculator/", "Tile Calculator – How Many Tiles Do I Need?",
       "Calculate how many tiles and boxes you need for a floor or wall, including a waste allowance for cuts.",
