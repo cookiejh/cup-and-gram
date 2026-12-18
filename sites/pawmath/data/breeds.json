@@ -26,5 +26,7 @@
  {"slug":"border-collie","name":"Border Collie","size":"medium","weight":"30–55 lb","life":"12–15 years"},
  {"slug":"cocker-spaniel","name":"Cocker Spaniel","size":"medium","weight":"20–30 lb","life":"10–14 years"},
  {"slug":"pug","name":"Pug","size":"small","weight":"14–18 lb","life":"13–15 years"},
- {"slug":"mastiff","name":"Mastiff","size":"giant","weight":"120–230 lb","life":"6–10 years"}
+ {"slug":"mastiff","name":"Mastiff","size":"giant","weight":"120–230 lb","life":"6–10 years"},
+ {"slug":"weimaraner","name":"Weimaraner","size":"large","weight":"55–90 lb","life":"10–13 years"},
+ {"slug":"brittany","name":"Brittany","size":"medium","weight":"30–40 lb","life":"12–14 years"}
 ]

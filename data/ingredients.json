@@ -35,5 +35,8 @@
   {"slug": "pumpkin-puree", "name": "Pumpkin Puree", "g_per_cup": 227, "note": "Plain canned pumpkin, not pumpkin pie filling."},
   {"slug": "applesauce", "name": "Applesauce", "g_per_cup": 255, "note": "Smooth unsweetened applesauce, often used to replace some oil."},
   {"slug": "mashed-banana", "name": "Mashed Banana", "g_per_cup": 227, "note": "Ripe bananas mashed smooth; about 2 to 3 medium bananas per cup."},
-  {"slug": "self-rising-flour", "name": "Self-Rising Flour", "g_per_cup": 113, "note": "Flour with baking powder and salt already mixed in."}
+  {"slug": "self-rising-flour", "name": "Self-Rising Flour", "g_per_cup": 113, "note": "Flour with baking powder and salt already mixed in."},
+  {"slug": "chopped-pecans", "name": "Chopped Pecans", "g_per_cup": 114, "note": "Pecan halves chopped into small pieces before measuring."},
+  {"slug": "sliced-almonds", "name": "Sliced Almonds", "g_per_cup": 86, "note": "Thin almond slices; light and airy, so a cup weighs less than whole nuts."},
+  {"slug": "semolina-flour", "name": "Semolina Flour", "g_per_cup": 163, "note": "Coarse durum wheat flour used for pasta and some breads."}
 ]
