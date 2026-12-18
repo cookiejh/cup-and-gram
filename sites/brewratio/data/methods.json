@@ -1,0 +1,10 @@
+[
+ {"slug":"pour-over","name":"Pour-Over","ratio":16,"range":"1:15 – 1:17","grind":"Medium-fine","note":"Rinse the paper filter first and bloom the grounds with about twice their weight in water for 30–45 seconds."},
+ {"slug":"drip-coffee-maker","name":"Drip Coffee Maker","ratio":17,"range":"1:16 – 1:18","grind":"Medium","note":"Machine 'cups' are usually 5–6 fl oz, not a full 8 oz mug, so check your carafe markings."},
+ {"slug":"french-press","name":"French Press","ratio":15,"range":"1:12 – 1:16","grind":"Coarse","note":"Steep about 4 minutes, then press slowly and pour right away so it does not over-extract."},
+ {"slug":"aeropress","name":"AeroPress","ratio":15,"range":"1:12 – 1:16","grind":"Fine to medium","note":"A single AeroPress holds about 250 ml of water; for bigger mugs, brew strong and top up with hot water."},
+ {"slug":"chemex","name":"Chemex","ratio":16,"range":"1:15 – 1:17","grind":"Medium-coarse","note":"Chemex filters are thick, so use a slightly coarser grind than other pour-overs."},
+ {"slug":"cold-brew","name":"Cold Brew Concentrate","ratio":5,"range":"1:4 – 1:8","grind":"Extra coarse","note":"Steep 12–18 hours in the fridge, strain, then dilute about 1:1 with water or milk."},
+ {"slug":"moka-pot","name":"Moka Pot","ratio":7,"range":"1:7 – 1:10","grind":"Fine","note":"Fill the basket level without tamping and keep the heat medium-low."},
+ {"slug":"iced-pour-over","name":"Iced Pour-Over","ratio":16,"range":"1:15 – 1:17 (water + ice)","grind":"Medium-fine","note":"Brew with about 60% of the water hot over the grounds and put the remaining 40% as ice in the carafe."}
+]
