@@ -6,7 +6,7 @@ from common import Site, card, field, select, table, links, tools, fmt, esc
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOGO = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">'
         '<path d="M4 9h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3" stroke="#8A4B22"/></svg>')
-S = Site("brewratio", "Brew Ratio", "https://brewratio.pages.dev", "#8A4B22", "#F3E6DA", LOGO,
+S = Site("brewratio", "Brew Ratio", "https://brewratio-97c.pages.dev", "#8A4B22", "#F3E6DA", LOGO,
          [("Calculator", "/coffee-ratio-calculator/"), ("Methods", "/coffee-ratio-chart/"), ("Cups", "/coffee-for-12-cups/")],
          "Free coffee brewing calculators.")
 
