@@ -42,14 +42,12 @@ def pace_card(dist="5", time="25:00"):
 targets = json.load(open(os.path.join(HERE, "data", "targets.json")))
 tlinks = [(f"{RACES[r][0]} in {nice_time(m)[0]}", f"/{r}-in-{m}-minutes-pace/") for r, m in targets]
 
-S.add("/", "Pace Math – Running Pace, Finish Time & Race Pace Calculators",
-      "Free running calculators: pace per mile and per kilometer, finish time from pace, and pace charts for 5K, 10K, half marathon and marathon goals.",
-      tools([("Pace Calculator", "Pace per mile and km from any finish time", "/pace-calculator/"),
-             ("Finish Time Calculator", "Predict your race time from your pace", "/finish-time-calculator/"),
-             ("Race Pace Chart", "Goal times for every distance", "/race-pace-chart/"),
-             ("Pace Converter", "Minutes per mile ↔ minutes per km", "/pace-converter/")])
-      + "<h2>Goal race paces</h2>" + links(tlinks),
-      eyebrow="Running calculators", h1="Know your pace,<br>run your race.", lede="Quick, exact pace math for training runs and race day.")
+# The home page is its own design (home_page.py); the tool pages below keep the document layout.
+sys.path.insert(0, HERE)
+from home_page import build_home  # noqa: E402
+build_home(S.out, RACES, targets, hms, nice_time, S.url,
+           f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={S.ads}" crossorigin="anonymous"></script>' if S.ads else "")
+S.urls.append("/")
 
 S.add("/pace-calculator/", "Running Pace Calculator – Pace per Mile and per Km",
       "Calculate your running pace per mile and per kilometer from your finish time for a 5K, 10K, half marathon, marathon or mile.",

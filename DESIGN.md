@@ -1,6 +1,6 @@
 # Design (December 2026 redesign)
 
-Each of the four sites now has its own look, dealt with the tasteskill design kit. The home page of
+Each of the seven sites now has its own look, dealt with the tasteskill design kit. The home page of
 each site is its own designed page; the tool and chart pages keep their one-column layout but take the
 same palette, fonts and logo colours.
 
@@ -10,6 +10,9 @@ same palette, fonts and logo colours.
 | Room Math | warm grey and amber (#FAF5F2, accent #B45309; ui-ux-pro-max Home & Interior) | Instrument Sans | `sites/roommath/home_page.py` |
 | Paw Math | mint and deep teal (#F0FDFA, accent #0F766E; ui-ux-pro-max Veterinary) | Geist | `sites/pawmath/home_page.py` |
 | Yarn & Yard | blush and wool red (#FEF2F2, accent #B91C1C; ui-ux-pro-max warm craft) | Urbanist | `sites/yarnandyard/home_page.py` |
+| Pace Math | three-stones (stone #eeecea, olive accent #5c6b54) | Geist | `sites/pacemath/home_page.py` |
+| Garden Math | clay-pine (warm soil #efe9e0, pine accent #2e5b44) | Geist | `sites/gardenmath/home_page.py` |
+| Brew Ratio | flour-terracotta (off-white #f6f1e7, terracotta accent #a3472b) | Onest | `sites/brewratio/home_page.py` |
 
 How it fits together:
 

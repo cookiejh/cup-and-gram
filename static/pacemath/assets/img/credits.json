@@ -1,0 +1,61 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f51296913-500.jpg",
+   "files": [
+    "photo-f51296913-500.jpg"
+   ],
+   "id": "f51296913",
+   "alt": "200 metres track running start line",
+   "by": "Santeri Viinamäki",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:200_metres_track_running_start_line.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f116463648-960.jpg",
+   "files": [
+    "photo-f116463648-500.jpg",
+    "photo-f116463648-960.jpg"
+   ],
+   "id": "f116463648",
+   "alt": "Running Barefoot",
+   "by": "Liji Jinaraj",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Running_Barefoot.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f182184903.jpg",
+   "files": [
+    "photo-f182184903-500.jpg",
+    "photo-f182184903-960.jpg",
+    "photo-f182184903.jpg"
+   ],
+   "id": "f182184903",
+   "alt": "Team Yokota welcomes runners for 45th Annual Frostbite Road Race (9485738)",
+   "by": "U.S. Air Force photo by Senior Airman Samantha White",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Team_Yokota_welcomes_runners_for_45th_Annual_Frostbite_Road_Race_(9485738).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f149395358-960.jpg",
+   "files": [
+    "photo-f149395358-500.jpg",
+    "photo-f149395358-960.jpg"
+   ],
+   "id": "f149395358",
+   "alt": "Running track at Otaniemi sports field",
+   "by": "JIP",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Running_track_at_Otaniemi_sports_field.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

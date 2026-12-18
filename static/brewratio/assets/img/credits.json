@@ -1,0 +1,63 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f58799075.jpg",
+   "files": [
+    "photo-f58799075-500.jpg",
+    "photo-f58799075-960.jpg",
+    "photo-f58799075.jpg"
+   ],
+   "id": "f58799075",
+   "alt": "Brewing coffee in a jug (Unsplash)",
+   "by": "Karl Fredrickson kfred",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Brewing_coffee_in_a_jug_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f94158196.jpg",
+   "files": [
+    "photo-f94158196-500.jpg",
+    "photo-f94158196-960.jpg",
+    "photo-f94158196.jpg"
+   ],
+   "id": "f94158196",
+   "alt": "Brewing Single Serving Pour Over Coffee",
+   "by": "JoeSeyd",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brewing_Single_Serving_Pour_Over_Coffee.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f27275646.jpg",
+   "files": [
+    "photo-f27275646-500.jpg",
+    "photo-f27275646-960.jpg",
+    "photo-f27275646.jpg"
+   ],
+   "id": "f27275646",
+   "alt": "Die Chemex 6 Cup",
+   "by": "Coffee Circle from Berlin, Deutschland",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Die_Chemex_6_Cup.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f204101260-500.jpg",
+   "files": [
+    "photo-f204101260-500.jpg"
+   ],
+   "id": "f204101260",
+   "alt": "Coffee beans (2026-12-01)",
+   "by": "Olgierd Rudak",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Coffee_beans_(2026-12-01).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

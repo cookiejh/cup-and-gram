@@ -1,0 +1,57 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f2808827-500.jpg",
+   "files": [
+    "photo-f2808827-500.jpg"
+   ],
+   "id": "f2808827",
+   "alt": "Raised bed",
+   "by": "Srl",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Raised_bed.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f37517134-500.jpg",
+   "files": [
+    "photo-f37517134-500.jpg"
+   ],
+   "id": "f37517134",
+   "alt": "Raised vegetable bed 3",
+   "by": "Kerstin Namuth",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Raised_vegetable_bed_3.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f5117520-500.jpg",
+   "files": [
+    "photo-f5117520-500.jpg"
+   ],
+   "id": "f5117520",
+   "alt": "Vegetable garden detail",
+   "by": "southernfoodwaysalliance ]",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vegetable_garden_detail.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f48855892-500.jpg",
+   "files": [
+    "photo-f48855892-500.jpg"
+   ],
+   "id": "f48855892",
+   "alt": "Sunny raised bed - Flickr - peganum (1)",
+   "by": "peganum from Small Dole, England",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunny_raised_bed_-_Flickr_-_peganum_(1).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

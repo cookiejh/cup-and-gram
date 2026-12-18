@@ -24,14 +24,12 @@ def ratio_card(water=500, unit="ml", r=16):
     return card([[field("w", "Water", water), select("u", "Unit", [("ml", "ml / grams"), ("oz", "fl oz")], unit)], [field("r", "Ratio 1 :", r)]], ratio_js)
 
 
-S.add("/", "Brew Ratio – Coffee to Water Ratio Calculator for Every Brew Method",
-      "Free coffee calculators: coffee-to-water ratio in grams and tablespoons for pour-over, French press, drip, AeroPress, Chemex, cold brew and moka pot.",
-      tools([("Ratio Calculator", "Grams of coffee for any amount of water", "/coffee-ratio-calculator/"),
-             ("Ratio Chart", "Starting ratios for every method", "/coffee-ratio-chart/"),
-             ("Coffee by the Cup", "How much for 1 to 12 cups", "/coffee-for-12-cups/"),
-             ("Grams to Tablespoons", "Scoop without a scale", "/coffee-grams-to-tablespoons/")])
-      + "<h2>By brew method</h2>" + links(mlinks) + "<h2>By number of cups</h2>" + links(clinks),
-      eyebrow="Coffee calculators", h1="The right ratio,<br>every cup.", lede="Weigh it once, and your coffee tastes the same every morning.")
+# The home page is its own design (home_page.py); the tool pages below keep the document layout.
+sys.path.insert(0, HERE)
+from home_page import build_home  # noqa: E402
+build_home(S.out, methods, CUPS, G_PER_TBSP, ML_PER_OZ, fmt, S.url,
+           f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={S.ads}" crossorigin="anonymous"></script>' if S.ads else "")
+S.urls.append("/")
 
 S.add("/coffee-ratio-calculator/", "Coffee to Water Ratio Calculator – Grams and Tablespoons",
       "Calculate how much coffee to use for any amount of water at your chosen ratio, in grams and tablespoons.",

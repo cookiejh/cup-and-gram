@@ -34,14 +34,12 @@ SFG = [("1 per square", ["Tomato (staked)", "Pepper", "Broccoli", "Cabbage", "Ca
        ("9 per square", ["Spinach", "Beets", "Bush beans", "Garlic", "Turnips"]),
        ("16 per square", ["Carrots", "Radishes", "Green onions"])]
 
-S.add("/", "Garden Math – Raised Bed Soil, Plant Spacing & Square Foot Garden Calculators",
-      "Free garden calculators: how much soil for a raised bed, how many plants fit at a given spacing, and a square foot gardening chart.",
-      tools([("Raised Bed Soil", "Cubic feet, yards and bags", "/raised-bed-soil-calculator/"),
-             ("Plant Spacing", "How many plants fit in a bed", "/plant-spacing-calculator/"),
-             ("Square Foot Gardening", "Plants per square chart", "/square-foot-gardening-chart/"),
-             ("Compost & Amendments", "Inches of compost to cubic feet", "/compost-calculator/")])
-      + "<h2>Soil for common bed sizes</h2>" + links(blinks),
-      eyebrow="Garden calculators", h1="Fill the bed,<br>not the shed.", lede="Buy the right amount of soil and plant the right number of seedlings.")
+# The home page is its own design (home_page.py); the tool pages below keep the document layout.
+sys.path.insert(0, HERE)
+from home_page import build_home  # noqa: E402
+build_home(S.out, beds, soil, DEPTHS, SFG, S.url,
+           f'\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={S.ads}" crossorigin="anonymous"></script>' if S.ads else "")
+S.urls.append("/")
 
 S.add("/raised-bed-soil-calculator/", "Raised Bed Soil Calculator – Cubic Feet, Yards and Bags",
       "Calculate how much soil you need to fill a raised garden bed, in cubic feet, cubic yards and 1.5 or 2 cubic foot bags.",

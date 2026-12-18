@@ -15,4 +15,4 @@ Each folder is its own Cloudflare Pages project (shared engine: `sites/common.py
 - Pace Math: build `python3 sites/pacemath/build.py`, output `sites/pacemath/public`, data `sites/pacemath/data/targets.json` ([race, minutes] goal times; race is 5k, 10k, half-marathon or marathon)
 - Garden Math: build `python3 sites/gardenmath/build.py`, output `sites/gardenmath/public`, data `sites/gardenmath/data/beds.json` ([length, width] raised bed sizes in feet)
 - Brew Ratio: build `python3 sites/brewratio/build.py`, output `sites/brewratio/public`, data `sites/brewratio/data/methods.json` (coffee brew methods)
-These three use the standard home layout from `common.py` and their theme files in `sites/deals/`.
+Every site's home page is its own design (`home_cupandgram.py` or `sites/<site>/home_page.py`, built on `sites/home.py`); the tool pages use `common.py` with the palette and fonts in `sites/deals/<site>.html`. See DESIGN.md.
