@@ -107,4 +107,5 @@ S.add("/fabric-calculator/", "Fabric Calculator – Yards to Meters and Width Co
       + "<p class='note'>Width conversion works for simple pattern pieces. Directional prints and large pieces may need extra; when in doubt, round up.</p>",
       eyebrow="Sewing", h1="Fabric Calculator", lede="Convert yards and meters, and adjust yardage for a different fabric width.")
 
+S.entities = [p['name'] for p in projects]
 S.finish("Yarn & Yard is a free set of calculators for knitters, crocheters and sewists. Yardage figures are typical estimates; your pattern and gauge come first.")

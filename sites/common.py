@@ -174,6 +174,8 @@ class Site:
                  h1="Page not found", head='<meta name="robots" content="noindex">', in_sitemap=False)
         os.replace(os.path.join(self.out, "404", "index.html"), os.path.join(self.out, "404.html"))
         os.rmdir(os.path.join(self.out, "404"))
+        from i18n import localize  # translated copies under /<lang>/ for every fully translated page
+        self.urls += localize(self.out, self.url, self.urls, getattr(self, "entities", ()))
         sitemap_and_robots(self.out, self.url, self.urls)
         indexnow(self.url, self.out, self.urls)
         print(f"{self.name}: built {len(self.urls)} pages")

@@ -104,5 +104,6 @@ for r, m in targets:
           + "<h2>Other goals</h2>" + links([x for x in tlinks if x[1] != path]),
           eyebrow=f"{name} pace", h1=f"{name} in {word}", crumbs=[("Pace Calculator", S.url + "/pace-calculator/")])
 
+S.entities = [v[0] for v in RACES.values()]
 S.finish("Pace Math is a free set of calculators for runners. Times assume an even pace; hills, weather and course length change real results.")
 shutil.copy(os.path.join(HERE, "..", "..", "static", "pacemath", "favicon.svg"), S.out)

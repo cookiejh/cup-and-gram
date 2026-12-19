@@ -90,5 +90,6 @@ for c in CUPS:
           + "<h2>Other amounts</h2>" + links([x for x in clinks if x[1] != path]),
           eyebrow="Coffee by the cup", h1=f"Coffee for {c} Cup{'s' if c > 1 else ''}")
 
+S.entities = [m['name'] for m in methods]
 S.finish("Brew Ratio is a free set of coffee calculators. Ratios are starting points; your beans, grinder and taste come first.")
 shutil.copy(os.path.join(HERE, "..", "..", "static", "brewratio", "favicon.svg"), S.out)

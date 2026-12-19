@@ -116,4 +116,5 @@ S.add("/cat-food-calculator/", "Cat Food Calculator – Daily Calories for Your 
       + "<p class='note'>A starting point only. Indoor cats often need less; check with your vet before changing your cat's diet.</p>",
       eyebrow="Cats", h1="Cat Food Calculator", lede="A quick estimate of your cat's daily calorie needs.")
 
+S.entities = [b['name'] for b in breeds]
 S.finish("Paw Math offers free calculators for dog and cat owners. Results are general estimates and are not a substitute for advice from a veterinarian.")
