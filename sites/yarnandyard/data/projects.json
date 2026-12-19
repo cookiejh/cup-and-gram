@@ -11,5 +11,6 @@
  {"slug":"headband","name":"Headband / Ear Warmer","size":"adult, about 4 × 20 in","yards":{"dk":[100,150],"worsted":[60,120],"bulky":[40,80]}},
  {"slug":"shawl","name":"Triangular Shawl","size":"adult, about 60 in wingspan","yards":{"fingering":[800,1100],"dk":[650,900],"worsted":[500,750]}},
  {"slug":"dishcloth","name":"Dishcloth","size":"about 8 × 8 in","yards":{"worsted":[50,100]}},
- {"slug":"baby-sweater","name":"Baby Sweater","size":"about 6–12 months","yards":{"fingering":[450,650],"dk":[350,550],"worsted":[300,450]}}
+ {"slug":"baby-sweater","name":"Baby Sweater","size":"about 6–12 months","yards":{"fingering":[450,650],"dk":[350,550],"worsted":[300,450]}},
+ {"slug":"fingerless-mitts","name":"Fingerless Mitts","size":"adult pair","yards":{"fingering":[200,300],"dk":[150,250],"worsted":[100,175]}}
 ]

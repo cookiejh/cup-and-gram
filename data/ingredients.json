@@ -38,5 +38,8 @@
   {"slug": "self-rising-flour", "name": "Self-Rising Flour", "g_per_cup": 113, "note": "Flour with baking powder and salt already mixed in."},
   {"slug": "chopped-pecans", "name": "Chopped Pecans", "g_per_cup": 114, "note": "Pecan halves chopped into small pieces before measuring."},
   {"slug": "sliced-almonds", "name": "Sliced Almonds", "g_per_cup": 86, "note": "Thin almond slices; light and airy, so a cup weighs less than whole nuts."},
-  {"slug": "semolina-flour", "name": "Semolina Flour", "g_per_cup": 163, "note": "Coarse durum wheat flour used for pasta and some breads."}
+  {"slug": "semolina-flour", "name": "Semolina Flour", "g_per_cup": 163, "note": "Coarse durum wheat flour used for pasta and some breads."},
+  {"slug": "oat-flour", "name": "Oat Flour", "g_per_cup": 92, "note": "Finely ground oats; light and fluffy, so a cup weighs much less than wheat flour."},
+  {"slug": "dried-cranberries", "name": "Dried Cranberries", "g_per_cup": 114, "note": "Sweetened dried cranberries, loosely packed; common in cookies, muffins and salads."},
+  {"slug": "ricotta-cheese", "name": "Ricotta Cheese", "g_per_cup": 227, "note": "Whole-milk ricotta for lasagna, stuffed shells and ricotta cookies."}
 ]
