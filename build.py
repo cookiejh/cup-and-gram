@@ -187,6 +187,8 @@ function sc(){const k=(+n.value||0)/(+o.value||1);r.textContent=t.value.split('\
         "<p><a href='/'>Go to the converter</a> or pick an ingredient from the home page.</p>", "/404/", '<meta name="robots" content="noindex">'))
     os.replace(os.path.join(OUT, "404", "index.html"), os.path.join(OUT, "404.html"))
     os.rmdir(os.path.join(OUT, "404"))
+    from i18n import localize  # translated copies under /<lang>/ for every fully translated page
+    urls += localize(OUT, SITE_URL, urls, [i["name"] for i in ings])
     sitemap_and_robots(OUT, SITE_URL, urls)
     indexnow(SITE_URL, OUT, urls)
     print(f"built {len(urls)} pages")
