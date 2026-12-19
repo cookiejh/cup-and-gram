@@ -305,7 +305,15 @@ def localize(out, site_url, urls, entities=()):
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             open(dst, "w", encoding="utf-8").write(txt)
             new.append(f"/{l}{u}")
-    print(f"  i18n: {len(new)} translated pages ({' '.join(f'{l}:{len(ok[l])}' for l in LANGS)})")
+    # what is still untranslated, for whoever fills in sites/i18n/<lang>.json next
+    allneed = set().union(*needs.values()) if needs else set()
+    tdir = os.path.join(DIR, "todo", site_url.split("//")[1].split(".")[0])
+    os.makedirs(tdir, exist_ok=True)
+    for l in LANGS:
+        miss = sorted(k for k in allneed if not good(l, k))
+        json.dump(miss, open(os.path.join(tdir, f"{l}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print(f"  i18n: {len(new)} translated pages ({' '.join(f'{l}:{len(ok[l])}' for l in LANGS)}); "
+          f"missing keys: {max(len([k for k in allneed if not good(l, k)]) for l in LANGS)} (see {os.path.relpath(tdir, HERE)})")
     return new
 
 
