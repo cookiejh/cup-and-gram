@@ -30,5 +30,7 @@
  {"slug":"weimaraner","name":"Weimaraner","size":"large","weight":"55–90 lb","life":"10–13 years"},
  {"slug":"brittany","name":"Brittany","size":"medium","weight":"30–40 lb","life":"12–14 years"},
  {"slug":"bichon-frise","name":"Bichon Frise","size":"small","weight":"12–18 lb","life":"14–15 years"},
- {"slug":"rhodesian-ridgeback","name":"Rhodesian Ridgeback","size":"large","weight":"70–85 lb","life":"10–12 years"}
+ {"slug":"rhodesian-ridgeback","name":"Rhodesian Ridgeback","size":"large","weight":"70–85 lb","life":"10–12 years"},
+ {"slug":"boston-terrier","name":"Boston Terrier","size":"small","weight":"12–25 lb","life":"11–13 years"},
+ {"slug":"bernese-mountain-dog","name":"Bernese Mountain Dog","size":"large","weight":"70–115 lb","life":"7–10 years"}
 ]

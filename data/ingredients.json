@@ -41,5 +41,8 @@
   {"slug": "semolina-flour", "name": "Semolina Flour", "g_per_cup": 163, "note": "Coarse durum wheat flour used for pasta and some breads."},
   {"slug": "oat-flour", "name": "Oat Flour", "g_per_cup": 92, "note": "Finely ground oats; light and fluffy, so a cup weighs much less than wheat flour."},
   {"slug": "dried-cranberries", "name": "Dried Cranberries", "g_per_cup": 114, "note": "Sweetened dried cranberries, loosely packed; common in cookies, muffins and salads."},
-  {"slug": "ricotta-cheese", "name": "Ricotta Cheese", "g_per_cup": 227, "note": "Whole-milk ricotta for lasagna, stuffed shells and ricotta cookies."}
+  {"slug": "ricotta-cheese", "name": "Ricotta Cheese", "g_per_cup": 227, "note": "Whole-milk ricotta for lasagna, stuffed shells and ricotta cookies."},
+  {"slug": "shredded-cheddar-cheese", "name": "Shredded Cheddar Cheese", "g_per_cup": 113, "note": "Loosely filled, not packed; the same weight works for shredded jack, mozzarella or Swiss."},
+  {"slug": "mini-marshmallows", "name": "Mini Marshmallows", "g_per_cup": 43, "note": "Very light for their volume; used in rice crispy treats, rocky road and sweet potato casserole."},
+  {"slug": "chopped-dates", "name": "Chopped Dates", "g_per_cup": 149, "note": "Pitted dates chopped into small pieces for date bars, quick breads and sticky toffee pudding."}
 ]
