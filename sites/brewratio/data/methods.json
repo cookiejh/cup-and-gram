@@ -6,5 +6,6 @@
  {"slug":"chemex","name":"Chemex","ratio":16,"range":"1:15 – 1:17","grind":"Medium-coarse","note":"Chemex filters are thick, so use a slightly coarser grind than other pour-overs."},
  {"slug":"cold-brew","name":"Cold Brew Concentrate","ratio":5,"range":"1:4 – 1:8","grind":"Extra coarse","note":"Steep 12–18 hours in the fridge, strain, then dilute about 1:1 with water or milk."},
  {"slug":"moka-pot","name":"Moka Pot","ratio":7,"range":"1:7 – 1:10","grind":"Fine","note":"Fill the basket level without tamping and keep the heat medium-low."},
- {"slug":"iced-pour-over","name":"Iced Pour-Over","ratio":16,"range":"1:15 – 1:17 (water + ice)","grind":"Medium-fine","note":"Brew with about 60% of the water hot over the grounds and put the remaining 40% as ice in the carafe."}
+ {"slug":"iced-pour-over","name":"Iced Pour-Over","ratio":16,"range":"1:15 – 1:17 (water + ice)","grind":"Medium-fine","note":"Brew with about 60% of the water hot over the grounds and put the remaining 40% as ice in the carafe."},
+ {"slug":"siphon","name":"Siphon","ratio":15,"range":"1:13 – 1:16","grind":"Medium","note":"Stir gently once the water rises into the top chamber, then take it off the heat after about 60–90 seconds so it draws down."}
 ]

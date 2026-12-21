@@ -44,5 +44,8 @@
   {"slug": "ricotta-cheese", "name": "Ricotta Cheese", "g_per_cup": 227, "note": "Whole-milk ricotta for lasagna, stuffed shells and ricotta cookies."},
   {"slug": "shredded-cheddar-cheese", "name": "Shredded Cheddar Cheese", "g_per_cup": 113, "note": "Loosely filled, not packed; the same weight works for shredded jack, mozzarella or Swiss."},
   {"slug": "mini-marshmallows", "name": "Mini Marshmallows", "g_per_cup": 43, "note": "Very light for their volume; used in rice crispy treats, rocky road and sweet potato casserole."},
-  {"slug": "chopped-dates", "name": "Chopped Dates", "g_per_cup": 149, "note": "Pitted dates chopped into small pieces for date bars, quick breads and sticky toffee pudding."}
+  {"slug": "chopped-dates", "name": "Chopped Dates", "g_per_cup": 149, "note": "Pitted dates chopped into small pieces for date bars, quick breads and sticky toffee pudding."},
+  {"slug": "olive-oil", "name": "Olive Oil", "g_per_cup": 216, "note": "Extra-virgin or light olive oil; use it in olive oil cakes, focaccia and dressings."},
+  {"slug": "coconut-oil", "name": "Coconut Oil", "g_per_cup": 218, "note": "Melted coconut oil; measure it liquid for vegan baking, granola and cookies."},
+  {"slug": "sweetened-condensed-milk", "name": "Sweetened Condensed Milk", "g_per_cup": 306, "note": "Thick and syrupy; a 14-ounce can holds about 1 1/4 cups, used in fudge, magic bars and key lime pie."}
 ]
