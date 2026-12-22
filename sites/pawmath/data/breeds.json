@@ -34,5 +34,7 @@
  {"slug":"boston-terrier","name":"Boston Terrier","size":"small","weight":"12–25 lb","life":"11–13 years"},
  {"slug":"bernese-mountain-dog","name":"Bernese Mountain Dog","size":"large","weight":"70–115 lb","life":"7–10 years"},
  {"slug":"english-springer-spaniel","name":"English Springer Spaniel","size":"medium","weight":"40–50 lb","life":"12–14 years"},
- {"slug":"newfoundland","name":"Newfoundland","size":"giant","weight":"100–150 lb","life":"9–10 years"}
+ {"slug":"newfoundland","name":"Newfoundland","size":"giant","weight":"100–150 lb","life":"9–10 years"},
+ {"slug":"lhasa-apso","name":"Lhasa Apso","size":"small","weight":"12–18 lb","life":"12–15 years"},
+ {"slug":"bloodhound","name":"Bloodhound","size":"large","weight":"80–110 lb","life":"10–12 years"}
 ]

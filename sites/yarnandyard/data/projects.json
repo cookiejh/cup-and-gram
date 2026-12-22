@@ -14,5 +14,6 @@
  {"slug":"baby-sweater","name":"Baby Sweater","size":"about 6–12 months","yards":{"fingering":[450,650],"dk":[350,550],"worsted":[300,450]}},
  {"slug":"fingerless-mitts","name":"Fingerless Mitts","size":"adult pair","yards":{"fingering":[200,300],"dk":[150,250],"worsted":[100,175]}},
  {"slug":"baby-booties","name":"Baby Booties","size":"about 0–6 months, pair","yards":{"fingering":[100,175],"dk":[75,125],"worsted":[60,100]}},
- {"slug":"slippers","name":"Slippers","size":"adult pair","yards":{"worsted":[150,250],"bulky":[100,175]}}
+ {"slug":"slippers","name":"Slippers","size":"adult pair","yards":{"worsted":[150,250],"bulky":[100,175]}},
+ {"slug":"sweater-vest","name":"Sweater Vest","size":"adult medium, sleeveless","yards":{"fingering":[800,1200],"dk":[650,950],"worsted":[500,800]}}
 ]
