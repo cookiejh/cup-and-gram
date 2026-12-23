@@ -50,5 +50,8 @@
   {"slug": "sweetened-condensed-milk", "name": "Sweetened Condensed Milk", "g_per_cup": 306, "note": "Thick and syrupy; a 14-ounce can holds about 1 1/4 cups, used in fudge, magic bars and key lime pie."},
   {"slug": "rye-flour", "name": "Rye Flour", "g_per_cup": 106, "note": "Medium rye, spooned and leveled; lighter per cup than wheat flour, used in rye bread, pumpernickel and crackers."},
   {"slug": "mayonnaise", "name": "Mayonnaise", "g_per_cup": 226, "note": "Full-fat mayonnaise packed into the cup; used in chocolate mayonnaise cake, dressings and dips."},
-  {"slug": "panko-bread-crumbs", "name": "Panko Bread Crumbs", "g_per_cup": 50, "note": "Light, flaky Japanese-style crumbs, poured in loosely; much lighter than fine dried bread crumbs."}
+  {"slug": "panko-bread-crumbs", "name": "Panko Bread Crumbs", "g_per_cup": 50, "note": "Light, flaky Japanese-style crumbs, poured in loosely; much lighter than fine dried bread crumbs."},
+  {"slug": "shelled-pistachios", "name": "Shelled Pistachios", "g_per_cup": 120, "note": "Whole shelled pistachio kernels, unsalted; chop after measuring for biscotti, baklava and cookies."},
+  {"slug": "tapioca-starch", "name": "Tapioca Starch", "g_per_cup": 113, "note": "Also sold as tapioca flour; spooned and leveled. Used in gluten-free baking and to thicken fruit pie fillings."},
+  {"slug": "grated-parmesan-cheese", "name": "Grated Parmesan Cheese", "g_per_cup": 100, "note": "Finely grated hard Parmesan, lightly spooned in; freshly grated fluffy shreds weigh less per cup."}
 ]
