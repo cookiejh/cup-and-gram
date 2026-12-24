@@ -38,5 +38,7 @@
  {"slug":"lhasa-apso","name":"Lhasa Apso","size":"small","weight":"12–18 lb","life":"12–15 years"},
  {"slug":"bloodhound","name":"Bloodhound","size":"large","weight":"80–110 lb","life":"10–12 years"},
  {"slug":"saint-bernard","name":"Saint Bernard","size":"giant","weight":"120–180 lb","life":"8–10 years"},
- {"slug":"papillon","name":"Papillon","size":"small","weight":"5–10 lb","life":"14–16 years"}
+ {"slug":"papillon","name":"Papillon","size":"small","weight":"5–10 lb","life":"14–16 years"},
+ {"slug":"collie","name":"Collie","size":"large","weight":"50–75 lb","life":"12–14 years"},
+ {"slug":"west-highland-white-terrier","name":"West Highland White Terrier","size":"small","weight":"15–20 lb","life":"13–15 years"}
 ]

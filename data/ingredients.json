@@ -53,5 +53,8 @@
   {"slug": "panko-bread-crumbs", "name": "Panko Bread Crumbs", "g_per_cup": 50, "note": "Light, flaky Japanese-style crumbs, poured in loosely; much lighter than fine dried bread crumbs."},
   {"slug": "shelled-pistachios", "name": "Shelled Pistachios", "g_per_cup": 120, "note": "Whole shelled pistachio kernels, unsalted; chop after measuring for biscotti, baklava and cookies."},
   {"slug": "tapioca-starch", "name": "Tapioca Starch", "g_per_cup": 113, "note": "Also sold as tapioca flour; spooned and leveled. Used in gluten-free baking and to thicken fruit pie fillings."},
-  {"slug": "grated-parmesan-cheese", "name": "Grated Parmesan Cheese", "g_per_cup": 100, "note": "Finely grated hard Parmesan, lightly spooned in; freshly grated fluffy shreds weigh less per cup."}
+  {"slug": "grated-parmesan-cheese", "name": "Grated Parmesan Cheese", "g_per_cup": 100, "note": "Finely grated hard Parmesan, lightly spooned in; freshly grated fluffy shreds weigh less per cup."},
+  {"slug": "vegetable-shortening", "name": "Vegetable Shortening", "g_per_cup": 184, "note": "Solid shortening pressed firmly into the cup to remove air pockets, then leveled."},
+  {"slug": "white-rice-flour", "name": "White Rice Flour", "g_per_cup": 142, "note": "Spooned and leveled; a common gluten-free base that is finer and lighter than cornmeal."},
+  {"slug": "peanuts", "name": "Peanuts", "g_per_cup": 142, "note": "Whole shelled peanuts; chopped peanuts pack a little more tightly per cup."}
 ]
