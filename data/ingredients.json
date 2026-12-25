@@ -56,5 +56,8 @@
   {"slug": "grated-parmesan-cheese", "name": "Grated Parmesan Cheese", "g_per_cup": 100, "note": "Finely grated hard Parmesan, lightly spooned in; freshly grated fluffy shreds weigh less per cup."},
   {"slug": "vegetable-shortening", "name": "Vegetable Shortening", "g_per_cup": 184, "note": "Solid shortening pressed firmly into the cup to remove air pockets, then leveled."},
   {"slug": "white-rice-flour", "name": "White Rice Flour", "g_per_cup": 142, "note": "Spooned and leveled; a common gluten-free base that is finer and lighter than cornmeal."},
-  {"slug": "peanuts", "name": "Peanuts", "g_per_cup": 142, "note": "Whole shelled peanuts; chopped peanuts pack a little more tightly per cup."}
+  {"slug": "peanuts", "name": "Peanuts", "g_per_cup": 142, "note": "Whole shelled peanuts; chopped peanuts pack a little more tightly per cup."},
+  {"slug": "sunflower-seeds", "name": "Sunflower Seeds", "g_per_cup": 140, "note": "Hulled kernels, raw or roasted; a cup of shelled seeds is lighter than a cup of whole nuts."},
+  {"slug": "flax-meal", "name": "Flax Meal", "g_per_cup": 100, "note": "Ground flaxseed spooned in and leveled; it packs down easily, so do not tap the cup."},
+  {"slug": "dry-bread-crumbs", "name": "Dry Bread Crumbs", "g_per_cup": 112, "note": "Plain, fine dried crumbs; much denser than fresh crumbs and heavier than flaky panko."}
 ]

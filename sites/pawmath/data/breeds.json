@@ -40,5 +40,7 @@
  {"slug":"saint-bernard","name":"Saint Bernard","size":"giant","weight":"120–180 lb","life":"8–10 years"},
  {"slug":"papillon","name":"Papillon","size":"small","weight":"5–10 lb","life":"14–16 years"},
  {"slug":"collie","name":"Collie","size":"large","weight":"50–75 lb","life":"12–14 years"},
- {"slug":"west-highland-white-terrier","name":"West Highland White Terrier","size":"small","weight":"15–20 lb","life":"13–15 years"}
+ {"slug":"west-highland-white-terrier","name":"West Highland White Terrier","size":"small","weight":"15–20 lb","life":"13–15 years"},
+ {"slug":"australian-cattle-dog","name":"Australian Cattle Dog","size":"medium","weight":"35–50 lb","life":"12–16 years"},
+ {"slug":"soft-coated-wheaten-terrier","name":"Soft Coated Wheaten Terrier","size":"medium","weight":"30–40 lb","life":"12–14 years"}
 ]
