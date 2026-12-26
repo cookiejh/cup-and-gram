@@ -42,5 +42,7 @@
  {"slug":"collie","name":"Collie","size":"large","weight":"50–75 lb","life":"12–14 years"},
  {"slug":"west-highland-white-terrier","name":"West Highland White Terrier","size":"small","weight":"15–20 lb","life":"13–15 years"},
  {"slug":"australian-cattle-dog","name":"Australian Cattle Dog","size":"medium","weight":"35–50 lb","life":"12–16 years"},
- {"slug":"soft-coated-wheaten-terrier","name":"Soft Coated Wheaten Terrier","size":"medium","weight":"30–40 lb","life":"12–14 years"}
+ {"slug":"soft-coated-wheaten-terrier","name":"Soft Coated Wheaten Terrier","size":"medium","weight":"30–40 lb","life":"12–14 years"},
+ {"slug":"alaskan-malamute","name":"Alaskan Malamute","size":"large","weight":"75–85 lb","life":"10–14 years"},
+ {"slug":"whippet","name":"Whippet","size":"medium","weight":"25–40 lb","life":"12–15 years"}
 ]

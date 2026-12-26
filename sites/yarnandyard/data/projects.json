@@ -18,5 +18,6 @@
  {"slug":"sweater-vest","name":"Sweater Vest","size":"adult medium, sleeveless","yards":{"fingering":[800,1200],"dk":[650,950],"worsted":[500,800]}},
  {"slug":"pillow-cover","name":"Pillow Cover","size":"about 16 × 16 in, knitted front and back","yards":{"worsted":[450,650],"bulky":[300,450]}},
  {"slug":"cardigan","name":"Adult Cardigan","size":"adult medium, long sleeves, button front","yards":{"fingering":[1900,2400],"dk":[1500,1950],"worsted":[1200,1600],"bulky":[850,1200]}},
- {"slug":"christmas-stocking","name":"Christmas Stocking","size":"about 18 in from cuff to toe","yards":{"worsted":[220,350],"bulky":[150,250]}}
+ {"slug":"christmas-stocking","name":"Christmas Stocking","size":"about 18 in from cuff to toe","yards":{"worsted":[220,350],"bulky":[150,250]}},
+ {"slug":"leg-warmers","name":"Leg Warmers","size":"adult pair, about 14 in long","yards":{"dk":[450,650],"worsted":[350,500],"bulky":[250,350]}}
 ]

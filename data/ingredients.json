@@ -59,5 +59,8 @@
   {"slug": "peanuts", "name": "Peanuts", "g_per_cup": 142, "note": "Whole shelled peanuts; chopped peanuts pack a little more tightly per cup."},
   {"slug": "sunflower-seeds", "name": "Sunflower Seeds", "g_per_cup": 140, "note": "Hulled kernels, raw or roasted; a cup of shelled seeds is lighter than a cup of whole nuts."},
   {"slug": "flax-meal", "name": "Flax Meal", "g_per_cup": 100, "note": "Ground flaxseed spooned in and leveled; it packs down easily, so do not tap the cup."},
-  {"slug": "dry-bread-crumbs", "name": "Dry Bread Crumbs", "g_per_cup": 112, "note": "Plain, fine dried crumbs; much denser than fresh crumbs and heavier than flaky panko."}
+  {"slug": "dry-bread-crumbs", "name": "Dry Bread Crumbs", "g_per_cup": 112, "note": "Plain, fine dried crumbs; much denser than fresh crumbs and heavier than flaky panko."},
+  {"slug": "hazelnuts", "name": "Hazelnuts", "g_per_cup": 142, "note": "Whole shelled hazelnuts (filberts); skinned or unskinned weigh about the same per cup."},
+  {"slug": "macadamia-nuts", "name": "Macadamia Nuts", "g_per_cup": 149, "note": "Whole shelled kernels; their round shape and high oil content make them heavier per cup than most nuts."},
+  {"slug": "pine-nuts", "name": "Pine Nuts", "g_per_cup": 142, "note": "Small shelled kernels, raw or toasted; they settle closely, so a level cup is fairly consistent."}
 ]
