@@ -44,5 +44,7 @@
  {"slug":"australian-cattle-dog","name":"Australian Cattle Dog","size":"medium","weight":"35–50 lb","life":"12–16 years"},
  {"slug":"soft-coated-wheaten-terrier","name":"Soft Coated Wheaten Terrier","size":"medium","weight":"30–40 lb","life":"12–14 years"},
  {"slug":"alaskan-malamute","name":"Alaskan Malamute","size":"large","weight":"75–85 lb","life":"10–14 years"},
- {"slug":"whippet","name":"Whippet","size":"medium","weight":"25–40 lb","life":"12–15 years"}
+ {"slug":"whippet","name":"Whippet","size":"medium","weight":"25–40 lb","life":"12–15 years"},
+ {"slug":"shetland-sheepdog","name":"Shetland Sheepdog","size":"small","weight":"15–25 lb","life":"12–14 years"},
+ {"slug":"chesapeake-bay-retriever","name":"Chesapeake Bay Retriever","size":"large","weight":"55–80 lb","life":"10–13 years"}
 ]

@@ -62,5 +62,8 @@
   {"slug": "dry-bread-crumbs", "name": "Dry Bread Crumbs", "g_per_cup": 112, "note": "Plain, fine dried crumbs; much denser than fresh crumbs and heavier than flaky panko."},
   {"slug": "hazelnuts", "name": "Hazelnuts", "g_per_cup": 142, "note": "Whole shelled hazelnuts (filberts); skinned or unskinned weigh about the same per cup."},
   {"slug": "macadamia-nuts", "name": "Macadamia Nuts", "g_per_cup": 149, "note": "Whole shelled kernels; their round shape and high oil content make them heavier per cup than most nuts."},
-  {"slug": "pine-nuts", "name": "Pine Nuts", "g_per_cup": 142, "note": "Small shelled kernels, raw or toasted; they settle closely, so a level cup is fairly consistent."}
+  {"slug": "pine-nuts", "name": "Pine Nuts", "g_per_cup": 142, "note": "Small shelled kernels, raw or toasted; they settle closely, so a level cup is fairly consistent."},
+  {"slug": "evaporated-milk", "name": "Evaporated Milk", "g_per_cup": 227, "note": "Unsweetened canned milk with about 60% of the water removed; not the same as sweetened condensed milk."},
+  {"slug": "sesame-seeds", "name": "Sesame Seeds", "g_per_cup": 142, "note": "Hulled white seeds, raw or toasted; black sesame seeds weigh about the same per cup."},
+  {"slug": "turbinado-sugar", "name": "Turbinado Sugar", "g_per_cup": 180, "note": "Coarse raw cane sugar with large crystals; it packs less densely than granulated sugar, so a cup weighs less."}
 ]
