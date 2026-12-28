@@ -20,5 +20,6 @@
  {"slug":"cardigan","name":"Adult Cardigan","size":"adult medium, long sleeves, button front","yards":{"fingering":[1900,2400],"dk":[1500,1950],"worsted":[1200,1600],"bulky":[850,1200]}},
  {"slug":"christmas-stocking","name":"Christmas Stocking","size":"about 18 in from cuff to toe","yards":{"worsted":[220,350],"bulky":[150,250]}},
  {"slug":"leg-warmers","name":"Leg Warmers","size":"adult pair, about 14 in long","yards":{"dk":[450,650],"worsted":[350,500],"bulky":[250,350]}},
- {"slug":"poncho","name":"Poncho","size":"adult, pullover style","yards":{"dk":[1100,1500],"worsted":[800,1200],"bulky":[550,850]}}
+ {"slug":"poncho","name":"Poncho","size":"adult, pullover style","yards":{"dk":[1100,1500],"worsted":[800,1200],"bulky":[550,850]}},
+ {"slug":"dog-sweater","name":"Dog Sweater","size":"small to medium dog, about 14–18 in back length","yards":{"dk":[250,450],"worsted":[200,350],"bulky":[125,250]}}
 ]
