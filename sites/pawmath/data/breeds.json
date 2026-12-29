@@ -48,5 +48,7 @@
  {"slug":"shetland-sheepdog","name":"Shetland Sheepdog","size":"small","weight":"15–25 lb","life":"12–14 years"},
  {"slug":"chesapeake-bay-retriever","name":"Chesapeake Bay Retriever","size":"large","weight":"55–80 lb","life":"10–13 years"},
  {"slug":"miniature-pinscher","name":"Miniature Pinscher","size":"small","weight":"8–10 lb","life":"12–16 years"},
- {"slug":"bullmastiff","name":"Bullmastiff","size":"giant","weight":"100–130 lb","life":"7–9 years"}
+ {"slug":"bullmastiff","name":"Bullmastiff","size":"giant","weight":"100–130 lb","life":"7–9 years"},
+ {"slug":"italian-greyhound","name":"Italian Greyhound","size":"small","weight":"7–14 lb","life":"14–15 years"},
+ {"slug":"irish-setter","name":"Irish Setter","size":"large","weight":"60–70 lb","life":"12–15 years"}
 ]

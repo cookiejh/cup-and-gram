@@ -68,5 +68,8 @@
   {"slug": "turbinado-sugar", "name": "Turbinado Sugar", "g_per_cup": 180, "note": "Coarse raw cane sugar with large crystals; it packs less densely than granulated sugar, so a cup weighs less."},
   {"slug": "half-and-half", "name": "Half-and-Half", "g_per_cup": 242, "note": "Equal parts whole milk and light cream; a cup weighs a little more than water because of the milk solids."},
   {"slug": "whole-almonds", "name": "Whole Almonds", "g_per_cup": 143, "note": "Whole unblanched almonds, raw or roasted; chopping them changes how tightly they pack, so weigh when a recipe is precise."},
-  {"slug": "quinoa", "name": "Quinoa", "g_per_cup": 170, "note": "Uncooked dry quinoa; rinse before cooking, and expect one cup dry to make about three cups cooked."}
+  {"slug": "quinoa", "name": "Quinoa", "g_per_cup": 170, "note": "Uncooked dry quinoa; rinse before cooking, and expect one cup dry to make about three cups cooked."},
+  {"slug": "cashews", "name": "Cashews", "g_per_cup": 113, "note": "Whole or chopped raw cashews; roasted and salted cashews weigh about the same per cup."},
+  {"slug": "mascarpone", "name": "Mascarpone", "g_per_cup": 227, "note": "Soft Italian cream cheese, packed into the cup; let it soften slightly so it levels without air pockets."},
+  {"slug": "brown-rice-flour", "name": "Brown Rice Flour", "g_per_cup": 128, "note": "Spooned and leveled; a whole-grain gluten-free flour that is a little lighter per cup than white rice flour."}
 ]
