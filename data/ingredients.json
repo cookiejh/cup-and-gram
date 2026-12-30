@@ -71,5 +71,8 @@
   {"slug": "quinoa", "name": "Quinoa", "g_per_cup": 170, "note": "Uncooked dry quinoa; rinse before cooking, and expect one cup dry to make about three cups cooked."},
   {"slug": "cashews", "name": "Cashews", "g_per_cup": 113, "note": "Whole or chopped raw cashews; roasted and salted cashews weigh about the same per cup."},
   {"slug": "mascarpone", "name": "Mascarpone", "g_per_cup": 227, "note": "Soft Italian cream cheese, packed into the cup; let it soften slightly so it levels without air pockets."},
-  {"slug": "brown-rice-flour", "name": "Brown Rice Flour", "g_per_cup": 128, "note": "Spooned and leveled; a whole-grain gluten-free flour that is a little lighter per cup than white rice flour."}
+  {"slug": "brown-rice-flour", "name": "Brown Rice Flour", "g_per_cup": 128, "note": "Spooned and leveled; a whole-grain gluten-free flour that is a little lighter per cup than white rice flour."},
+  {"slug": "pastry-flour", "name": "Pastry Flour", "g_per_cup": 106, "note": "Spooned and leveled; a soft, low-protein flour for tender pie crusts, biscuits and scones, lighter per cup than all-purpose."},
+  {"slug": "coconut-flour", "name": "Coconut Flour", "g_per_cup": 128, "note": "Spooned and leveled; very absorbent, so recipes use far less of it than wheat flour and add extra eggs or liquid."},
+  {"slug": "potato-starch", "name": "Potato Starch", "g_per_cup": 152, "note": "Spooned and leveled; a fine gluten-free thickener and baking starch, not the same as potato flour."}
 ]
