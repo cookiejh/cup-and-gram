@@ -23,5 +23,6 @@
  {"slug":"poncho","name":"Poncho","size":"adult, pullover style","yards":{"dk":[1100,1500],"worsted":[800,1200],"bulky":[550,850]}},
  {"slug":"dog-sweater","name":"Dog Sweater","size":"small to medium dog, about 14–18 in back length","yards":{"dk":[250,450],"worsted":[200,350],"bulky":[125,250]}},
  {"slug":"kids-sweater","name":"Kids Sweater","size":"child size 4–8, long sleeves","yards":{"fingering":[900,1300],"dk":[700,1000],"worsted":[550,850],"bulky":[400,600]}},
- {"slug":"balaclava","name":"Balaclava","size":"adult, close-fitting hood with face opening","yards":{"dk":[200,325],"worsted":[150,250],"bulky":[100,175]}}
+ {"slug":"balaclava","name":"Balaclava","size":"adult, close-fitting hood with face opening","yards":{"dk":[200,325],"worsted":[150,250],"bulky":[100,175]}},
+ {"slug":"wrap","name":"Rectangular Wrap","size":"adult, about 20 × 70 in","yards":{"fingering":[900,1300],"dk":[750,1100],"worsted":[600,900]}}
 ]

@@ -52,5 +52,7 @@
  {"slug":"italian-greyhound","name":"Italian Greyhound","size":"small","weight":"7–14 lb","life":"14–15 years"},
  {"slug":"irish-setter","name":"Irish Setter","size":"large","weight":"60–70 lb","life":"12–15 years"},
  {"slug":"basenji","name":"Basenji","size":"medium","weight":"22–24 lb","life":"13–14 years"},
- {"slug":"cairn-terrier","name":"Cairn Terrier","size":"small","weight":"13–14 lb","life":"13–15 years"}
+ {"slug":"cairn-terrier","name":"Cairn Terrier","size":"small","weight":"13–14 lb","life":"13–15 years"},
+ {"slug":"miniature-poodle","name":"Miniature Poodle","size":"small","weight":"10–15 lb","life":"10–18 years"},
+ {"slug":"old-english-sheepdog","name":"Old English Sheepdog","size":"large","weight":"60–100 lb","life":"10–12 years"}
 ]

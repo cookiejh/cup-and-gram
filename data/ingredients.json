@@ -74,5 +74,8 @@
   {"slug": "brown-rice-flour", "name": "Brown Rice Flour", "g_per_cup": 128, "note": "Spooned and leveled; a whole-grain gluten-free flour that is a little lighter per cup than white rice flour."},
   {"slug": "pastry-flour", "name": "Pastry Flour", "g_per_cup": 106, "note": "Spooned and leveled; a soft, low-protein flour for tender pie crusts, biscuits and scones, lighter per cup than all-purpose."},
   {"slug": "coconut-flour", "name": "Coconut Flour", "g_per_cup": 128, "note": "Spooned and leveled; very absorbent, so recipes use far less of it than wheat flour and add extra eggs or liquid."},
-  {"slug": "potato-starch", "name": "Potato Starch", "g_per_cup": 152, "note": "Spooned and leveled; a fine gluten-free thickener and baking starch, not the same as potato flour."}
+  {"slug": "potato-starch", "name": "Potato Starch", "g_per_cup": 152, "note": "Spooned and leveled; a fine gluten-free thickener and baking starch, not the same as potato flour."},
+  {"slug": "chia-seeds", "name": "Chia Seeds", "g_per_cup": 148, "note": "Whole dry seeds; they absorb many times their weight in liquid, so measure them dry before soaking."},
+  {"slug": "lard", "name": "Lard", "g_per_cup": 226, "note": "Solid rendered pork fat, packed firmly into the cup; gives pie crusts and biscuits a flaky, tender texture."},
+  {"slug": "wheat-germ", "name": "Wheat Germ", "g_per_cup": 112, "note": "Toasted or raw; light and fluffy, so spoon it in and level without packing. Store it in the fridge to keep it fresh."}
 ]
