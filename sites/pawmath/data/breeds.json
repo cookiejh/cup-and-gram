@@ -54,5 +54,7 @@
  {"slug":"basenji","name":"Basenji","size":"medium","weight":"22–24 lb","life":"13–14 years"},
  {"slug":"cairn-terrier","name":"Cairn Terrier","size":"small","weight":"13–14 lb","life":"13–15 years"},
  {"slug":"miniature-poodle","name":"Miniature Poodle","size":"small","weight":"10–15 lb","life":"10–18 years"},
- {"slug":"old-english-sheepdog","name":"Old English Sheepdog","size":"large","weight":"60–100 lb","life":"10–12 years"}
+ {"slug":"old-english-sheepdog","name":"Old English Sheepdog","size":"large","weight":"60–100 lb","life":"10–12 years"},
+ {"slug":"english-cocker-spaniel","name":"English Cocker Spaniel","size":"medium","weight":"26–34 lb","life":"12–14 years"},
+ {"slug":"parson-russell-terrier","name":"Parson Russell Terrier","size":"small","weight":"13–17 lb","life":"13–15 years"}
 ]
