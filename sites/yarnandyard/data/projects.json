@@ -25,5 +25,6 @@
  {"slug":"kids-sweater","name":"Kids Sweater","size":"child size 4–8, long sleeves","yards":{"fingering":[900,1300],"dk":[700,1000],"worsted":[550,850],"bulky":[400,600]}},
  {"slug":"balaclava","name":"Balaclava","size":"adult, close-fitting hood with face opening","yards":{"dk":[200,325],"worsted":[150,250],"bulky":[100,175]}},
  {"slug":"wrap","name":"Rectangular Wrap","size":"adult, about 20 × 70 in","yards":{"fingering":[900,1300],"dk":[750,1100],"worsted":[600,900]}},
- {"slug":"kids-hat","name":"Kids Hat","size":"child, about 3–10 years","yards":{"fingering":[225,325],"dk":[175,250],"worsted":[125,175],"bulky":[90,125]}}
+ {"slug":"kids-hat","name":"Kids Hat","size":"child, about 3–10 years","yards":{"fingering":[225,325],"dk":[175,250],"worsted":[125,175],"bulky":[90,125]}},
+ {"slug":"tank-top","name":"Tank Top","size":"adult medium, sleeveless top","yards":{"fingering":[600,950],"dk":[500,800]}}
 ]

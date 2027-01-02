@@ -74,7 +74,7 @@ for b in breeds:
     S.add(p, f"{b['name']} Age in Human Years – Calculator & Chart",
           f"How old is a {b['name']} in human years? A 5 year old {b['name']} is about {five} in human years. Free calculator and chart.",
           f"<p class='answer'><strong>A 5 year old {esc(b['name'])} is about {five} in human years.</strong> "
-          f"{esc(b['name'])}s are a {b['size']} breed, typically {esc(b['weight'])}, with a usual life expectancy of {esc(b['life'])}.</p>"
+          f"{esc(b['name'])}{'' if b['name'].endswith('s') else 's'} are a {b['size']} breed, typically {esc(b['weight'])}, with a usual life expectancy of {esc(b['life'])}.</p>"
           + dog_card(b["size"]) + f"<h2>{esc(b['name'])} age chart</h2>" + table(["Dog age", "Human years"], rows)
           + f"<h2>How {esc(b['name'])} years are counted</h2><p>Dogs grow up fast. A {esc(b['name'])}'s first year equals about {SIZES[b['size']][1]} human years "
             f"and the second brings it to about {SIZES[b['size']][2]}. After that, a {b['size']} dog ages roughly {SIZES[b['size']][3]} human years for each calendar year. "
@@ -83,8 +83,8 @@ for b in breeds:
                f"a {esc(b['name'])} can be thought of as a senior from about age {senior(b['life'])}, when regular check-ups become more important.</p>" if senior(b['life']) else "")
           + qa([(f"How old is a 5 year old {b['name']} in human years?", f"About {five} human years."),
                 (f"How old is a 10 year old {b['name']} in human years?", f"About {round(dog_years(10, b['size']))} human years."),
-                (f"How long do {b['name']}s live?", f"Typically {esc(b['life'])}. Genetics, weight, exercise and vet care all make a difference."),
-                (f"How big does a {b['name']} get?", f"Adult {esc(b['name'])}s are typically {esc(b['weight'])}, which puts them in the {b['size']} size group for age estimates.")])
+                (f"How long do {b['name']}{'' if b['name'].endswith('s') else 's'} live?", f"Typically {esc(b['life'])}. Genetics, weight, exercise and vet care all make a difference."),
+                (f"How big does a {b['name']} get?", f"Adult {esc(b['name'])}{'' if b['name'].endswith('s') else 's'} are typically {esc(b['weight'])}, which puts them in the {b['size']} size group for age estimates.")])
           + "<h2>Other breeds</h2>" + links([x for x in breed_links if x[1] != p]),
           eyebrow="Dog age by breed", h1=f"{esc(b['name'])} Age in Human Years", crumbs=[("Dog Age Calculator", S.url + "/dog-age-calculator/")])
 

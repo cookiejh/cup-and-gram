@@ -80,5 +80,8 @@
   {"slug": "wheat-germ", "name": "Wheat Germ", "g_per_cup": 112, "note": "Toasted or raw; light and fluffy, so spoon it in and level without packing. Store it in the fridge to keep it fresh."},
   {"slug": "blueberries", "name": "Blueberries", "g_per_cup": 148, "note": "Fresh whole berries, loosely filled to the rim; frozen berries weigh about the same. Toss in a little flour before folding into batter."},
   {"slug": "sliced-strawberries", "name": "Sliced Strawberries", "g_per_cup": 166, "note": "Fresh berries, hulled and sliced, gently filled without crushing. Whole berries leave gaps and weigh less per cup."},
-  {"slug": "fresh-cranberries", "name": "Fresh Cranberries", "g_per_cup": 100, "note": "Whole fresh or frozen berries; no need to thaw frozen ones before baking. Much lighter per cup than dried cranberries."}
+  {"slug": "fresh-cranberries", "name": "Fresh Cranberries", "g_per_cup": 100, "note": "Whole fresh or frozen berries; no need to thaw frozen ones before baking. Much lighter per cup than dried cranberries."},
+  {"slug": "buckwheat-flour", "name": "Buckwheat Flour", "g_per_cup": 120, "note": "Spoon into the cup and level off. Gluten-free and earthy; usually mixed with wheat flour for pancakes and crêpes."},
+  {"slug": "agave-syrup", "name": "Agave Syrup", "g_per_cup": 336, "note": "Light or amber agave nectar. Sweeter than sugar and heavier than water; grease the cup so it pours out cleanly."},
+  {"slug": "dried-apricots", "name": "Dried Apricots", "g_per_cup": 128, "note": "Diced dried apricots, loosely packed. Whole halves leave gaps, so chop before measuring."}
 ]
